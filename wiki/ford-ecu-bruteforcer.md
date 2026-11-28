@@ -5,7 +5,7 @@ summary: "Security access brute-force tool for pre-2011 Ford ECUs with 3-byte se
 type: entity
 category: "Diagnostic Tools"
 url: "https://github.com/jakka351/Ford-ECU-Bruteforcer"
-status: maintenance
+status: archived
 last_checked: 2026-10-31
 created: 2026-10-31
 updated: 2026-11-17
@@ -75,3 +75,5 @@ archived, but the latest dated README update is 17/10/2024.
 - [UDS seed/key](concepts/uds-seed-key.md) — the weakness this tool operationalises.
 - [udsoncan](udsoncan.md) — standards-based SecurityAccess workflows.
 - [Gallia](gallia.md) — the research-grade UDS/DoIP framework.
+
+> Delisted from the source list as of a43070a. Tombstoned, not deleted (see AGENTS.md).

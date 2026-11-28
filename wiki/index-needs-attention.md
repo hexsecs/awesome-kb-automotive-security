@@ -2,16 +2,22 @@
 
 Generated from page frontmatter by tools/ingest.py. A page may appear in more than one queue. 'Brief by design' entries are triaged pointers needing no action. Do not edit by hand.
 
-## Unverified resources (8)
+## Unverified resources (14)
 
+- [AI CAN Bus Reverse Engineering](ai-can-bus-reverse-engineering.md)
+- [Automotive Security Research Group (ASRG)](automotive-security-research-group-asrg.md)
 - [Blind Trailer Shouting](blind-trailer-shouting.md)
+- [CICEVSE2024](cicevse2024.md)
+- [CICIoV2024](ciciov2024.md)
 - [Cabana](cabana.md)
 - [Context Aware Anomaly Detection in Automotive CAN Without Decoding](context-aware-anomaly-detection-in-automotive-can-without-decoding.md)
 - [Hacking a head unit with malicious PNG](hacking-a-head-unit-with-malicious-png.md)
+- [Making the Magic Leap past NVIDIA's secure bootchain and breaking some Tesla Autopilots along the way](making-the-magic-leap-past-nvidia-s-secure-bootchain-and-breaking-some-tesla-autopilots-along-the-way.md)
 - [Smart Bus Smart Hacking: From Free WiFi to Total Control](smart-bus-smart-hacking-from-free-wifi-to-total-control.md)
 - [The hack, the crash and two smoking barrels. (And all the times I (almost) killed an engineer.)](the-hack-the-crash-and-two-smoking-barrels-and-all-the-times-i-almost-killed-an-engineer.md)
 - [WebUSB CAN](webusb-can.md)
 - [automotive](automotive.md)
+- [iso15118](iso15118.md)
 
 ## Graph orphans (6)
 
@@ -36,9 +42,10 @@ _None._
 
 _None._
 
-## Tombstoned pages (5)
+## Tombstoned pages (6)
 
 - [CANalyse](canalyse.md)
+- [Ford-ECU-Bruteforcer](ford-ecu-bruteforcer.md)
 - [Kayak](kayak.md)
 - [SynCAN](syncan.md)
 - [Universal Radio Hacker (URH)](universal-radio-hacker-urh.md)

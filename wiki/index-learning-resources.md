@@ -2,7 +2,9 @@
 
 Browse by facet: [Learning](index-facet-learning.md) (9 here), [Attack techniques](index-facet-attack.md) (4 here), [Authentication & keys](index-facet-authentication.md) (3 here), [CAN](index-facet-can.md) (3 here), [Automotive Ethernet](index-facet-ethernet.md) (3 here), [Firmware & updates](index-facet-firmware.md) (3 here).
 
+- [AI CAN Bus Reverse Engineering](ai-can-bus-reverse-engineering.md) — Walkthrough by CSS Electronics of reverse engineering CAN signals into DBC files with Claude Code, python-can and open-source skills.
 - [Automotive Cybersecurity Roadmap](automotive-cybersecurity-roadmap.md) — Structured learning path from CAN and UDS fundamentals through TARA, firmware reverse engineering, and hardware hacking into specialized career tracks.
+- [Automotive Security Research Group (ASRG)](automotive-security-research-group-asrg.md) — Non-profit community with local chapters worldwide that runs talks, workshops, and CTFs, and hosts open research projects such as an automotive…
 - [Automotive Security Timeline](automotive-security-timeline.md) — Continuously updated knowledge base of automotive cybersecurity events including vulnerability disclosures, attack demonstrations, Pwn2Own Automotive…
 - [Automotive-Networking-Security](automotive-networking-security.md) — Automotive networking security standards and solutions overview.
 - [Bypassing Debug Password Protection on the RH850 Family](bypassing-debug-password-protection-on-the-rh850-family.md) — Quarkslab walkthrough of defeating the 16-byte IDCODE debug lock on Renesas RH850 ECU microcontrollers with crowbar voltage glitching, using a ChipWhisperer…

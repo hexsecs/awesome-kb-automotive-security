@@ -7,7 +7,6 @@ Browse by facet: [Tools & libraries](index-facet-tools.md) (20 here), [Diagnosti
 - [conescan](conescan.md) — Automotive ECU hacking supertool for firmware dumping and manipulation via J2534 OBD interfaces.
 - [doip-sim-ecu-dsl](doip-sim-ecu-dsl.md) — Kotlin DSL for scripting simulated DoIP ECUs, reachable over Ethernet, CAN with ISO-TP, or both at once, for exercising diagnostic clients against UDS error…
 - [EcuBus-Pro](ecubus-pro.md) — Cross-platform open-source ECU tool with UDS, CAN-TP, DoIP, LIN, and SOME/IP support, DBC and LDF databases, TypeScript scripting in the style of CAPL, and…
-- [Ford-ECU-Bruteforcer](ford-ecu-bruteforcer.md) — Security access brute-force tool for pre-2011 Ford ECUs with 3-byte seed and 5-byte key.
 - [gallia](gallia.md) — Extendable automotive pentesting framework from Fraunhofer AISEC focused on UDS, with DoIP and ISO-TP transports and structured logging for reproducible scans.
 - [iso14229](iso14229.md) — Dependency-free C implementation of a UDS (ISO 14229) server and client with built-in ISO-TP, for building embedded ECU targets and test tools.
 - [odxtools](odxtools.md) — Python toolkit for parsing ODX/PDX (ISO 22901) diagnostic databases and encoding, decoding, and snooping ECU diagnostic sessions.
@@ -22,3 +21,4 @@ Browse by facet: [Tools & libraries](index-facet-tools.md) (20 here), [Diagnosti
 - [udsoncan](udsoncan.md) — Python implementation of the ISO 14229 UDS protocol covering session control, security access, data identifiers, and routine control.
 - [UnlockECU](unlockecu.md) — Free seed-key unlocking tool for Bosch, Continental, Delphi, Daimler, and Marquardt ECUs without proprietary DLLs.
 - [VW_Flash](vw-flash.md) — Flashing tools for VW AG control units over UDS supporting Simos18.1/6/10 and DQ250-MQB.
+- [Ford-ECU-Bruteforcer (delisted)](ford-ecu-bruteforcer.md) — Security access brute-force tool for pre-2011 Ford ECUs with 3-byte seed and 5-byte key.
