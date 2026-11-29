@@ -1,19 +1,19 @@
 ---
-uid: 01a19d3c-af3c-7f86-9f82-d46b6aa93ade
+uid: "01a19d3c-af3c-7f86-9f82-d46b6aa93ade"
 title: "Building Secure Cars"
 summary: "Dennis Kengo Oka, Wiley 2021. Focuses on assuring the automotive software development lifecycle, from secure coding and static analysis through fuzzing and…"
 type: entity
 category: "Books"
-url: "https://www.wiley.com/en-us/Building+Secure+Cars:+Assuring+the+Automotive+Software+Development+Lifecycle-p-9781119710745"
-status: published
-last_checked: 2026-11-01
-created: 2026-10-31
-updated: 2026-11-17
-depth: brief
-depth_note: "brief by design — book, no open primary text"
-source_list: awesome-automotive-security
-source_commit: b7b92a7
+url: "https://books.google.com/books?id=TD8gEAAAQBAJ"
+status: "published"
+last_checked: "2026-11-01"
+created: "2026-10-31"
+updated: "2026-11-29"
+depth: "brief"
+source_list: "awesome-automotive-security"
+source_commit: "50fabd4"
 list_summary: "Dennis Kengo Oka, Wiley 2021. Focuses on assuring the automotive software development lifecycle, from secure coding and static analysis through fuzzing and penetration testing."
+depth_note: "brief by design — book, no open primary text"
 sources:
   - url: "https://www.wiley.com/en-us/Building+Secure+Cars:+Assuring+the+Automotive+Software+Development+Lifecycle-p-9781119710745"
     retrieved: 2026-11-01
