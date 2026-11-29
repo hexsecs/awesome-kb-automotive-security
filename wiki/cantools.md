@@ -8,22 +8,18 @@ url: "https://github.com/cantools/cantools"
 status: active
 last_checked: 2026-10-31
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Python library for CAN bus diagnostics, DBC parsing, and message decoding/encoding."
 related:
-  - python-can
-  - canmatrix
-  - canarchy
-  - kayak
-  - opendbc
-  - canlab
-  - savvycan
-  - can-playground
-  - dbc-semantic-layer
-  - canalyse
+  - "odxtools"
+  - "cangaroo"
+  - "opendbc"
+  - "can-playground"
+  - "ai-can-bus-reverse-engineering"
+  - "canmatrix"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

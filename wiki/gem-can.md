@@ -8,7 +8,7 @@ url: "https://zenodo.org/records/17834775"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: brief
 depth_note: "brief by design — dataset archive with README and metadata, no paper text linked"
 source_list: awesome-automotive-security
@@ -20,9 +20,9 @@ sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-01
 related:
-  - syncan
-  - car-hacking-dataset
-  - in-vehicle-intrusion-detection
+  - "ciciov2024"
+  - "veremi-extension"
+  - "canhack"
 facets: [can, ids, attack, datasets]
 ---
 

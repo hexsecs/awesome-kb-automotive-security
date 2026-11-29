@@ -8,17 +8,18 @@ url: "https://www.usenix.org/conference/woot26/presentation/chen"
 status: published
 last_checked: 2026-11-17
 created: 2026-11-12
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: 058bc80
 list_summary: "Chen et al., USENIX WOOT 2026. Demonstrates identifier impersonation and forced battery discharge against production EVs and live charging networks, showing DIN 70121 sessions trust protocol messages over physical verification."
 related:
-  - brokenwire-wireless-disruption-of-ccs-electric-vehicle-charging
-  - race-to-charge-concurrency-bugs-and-state-integrity-violations-in-ev-charging-infrastructure
-  - relay-attacks-on-passive-keyless-entry-and-start-systems-in-modern-cars
-  - pedal-to-the-bare-metal
-  - charging-trust-chain
+  - "on-the-real-world-applicability-of-automotive-can-intrusion-detection-systems"
+  - "brokenwire-wireless-disruption-of-ccs-electric-vehicle-charging"
+  - "robust-physical-world-attacks-on-deep-learning-visual-classification"
+  - "relay-attacks-on-passive-keyless-entry-and-start-systems-in-modern-cars"
+  - "dirty-road-can-attack-security-of-deep-learning-based-automated-lane-centering-under-physical-world-attack"
+  - "too-good-to-be-safe-tricking-lane-detection-in-autonomous-driving-with-crafted-perturbations"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-12

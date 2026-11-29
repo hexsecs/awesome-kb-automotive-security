@@ -8,18 +8,18 @@ url: "https://github.com/provrb/obdium"
 status: active
 last_checked: 2026-10-31
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Rust-based OBD-II diagnostic tool with modern Tauri GUI supporting live data, DTC analysis, and offline VIN decoding."
 related:
-  - opendbc
-  - savvycan
-  - python-can-isotp
-  - can-playground
-  - diagnostic-service-abuse
-  - simulation-and-test-doubles
+  - "can-playground"
+  - "canarchy"
+  - "cantact"
+  - "opensovd-classic-diagnostic-adapter"
+  - "nullsec-carfuzz"
+  - "canlab"
 license: GPL-3.0
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"

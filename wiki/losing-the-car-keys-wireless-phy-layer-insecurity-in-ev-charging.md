@@ -8,7 +8,7 @@ url: "https://www.usenix.org/conference/usenixsecurity19/presentation/baker"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-01
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -19,14 +19,12 @@ sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31
 related:
-  - pyplc
-  - openv2g
-  - open-plc-utils
-  - ocpp-charging-attacks
-  - brokenwire-wireless-disruption-of-ccs-electric-vehicle-charging
-  - charge-it-to-my-neighbor-a-relay-attack-on-iso-15118-plug-and-charge-payment
-  - current-affairs-a-security-measurement-study-of-ccs-ev-charging-deployments
-  - charging-trust-chain
+  - "brokenwire-wireless-disruption-of-ccs-electric-vehicle-charging"
+  - "one-modem-to-brick-them-all-exploiting-vulnerabilities-in-the-ev-charging-communication"
+  - "security-and-privacy-vulnerabilities-of-in-car-wireless-networks-a-tire-pressure-monitoring-system-case-study"
+  - "open-plc-utils"
+  - "pyplc"
+  - "reversing-a-brake-ecu-firmware-update"
 facets: [ev-charging, research, standards]
 ---
 

@@ -8,20 +8,18 @@ url: "https://zenodo.org/records/18715820"
 status: published
 last_checked: 2026-11-17
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Lee, Lee, Jun, and Kim, escar USA 2024. Presents 14 attack scenarios against the J1939 protocol used in commercial vehicles, seven of them new."
 related:
-  - pretty-j1939
-  - truckdevil
-  - cybersecurity-for-commercial-vehicles
-  - reversing-a-brake-ecu-firmware-update
-  - perspective-shift-attacks-against-optical-perception-sensors-a-novel-attack-vector-on-lidar-and-camera
-  - fleet-cyber-challenge
-  - j1939
-  - the-vehicle-may-be-sick-denial-of-diagnostic-services-by-exploiting-the-can-transport-protocol
+  - "the-vehicle-may-be-sick-denial-of-diagnostic-services-by-exploiting-the-can-transport-protocol"
+  - "pretty-j1939"
+  - "candid-a-stealthy-stepping-stone-attack-to-bypass-authentication-on-ecus"
+  - "perspective-shift-attacks-against-optical-perception-sensors-a-novel-attack-vector-on-lidar-and-camera"
+  - "cybersecurity-for-commercial-vehicles"
+  - "comprehensive-experimental-analyses-of-automotive-attack-surfaces"
 sources:
   - url: "https://zenodo.org/records/18715820"
     retrieved: 2026-11-01

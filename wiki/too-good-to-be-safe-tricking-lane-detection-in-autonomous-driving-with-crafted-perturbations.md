@@ -8,17 +8,18 @@ url: "https://www.usenix.org/conference/usenixsecurity21/presentation/jing"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Jing et al., USENIX Security 2021. First lane-detection attack validated on a real production vehicle, exploiting the module's over-sensitivity with small road markings."
 related:
-  - dirty-road-can-attack-security-of-deep-learning-based-automated-lane-centering-under-physical-world-attack
-  - adversarial-sensor-attack-on-lidar-based-perception-in-autonomous-driving
-  - remote-attacks-on-automated-vehicles-sensors-experiments-on-camera-and-lidar
-  - robust-physical-world-attacks-on-deep-learning-visual-classification
-  - physical-channel-sensor-attacks
+  - "dirty-road-can-attack-security-of-deep-learning-based-automated-lane-centering-under-physical-world-attack"
+  - "on-the-realism-of-lidar-spoofing-attacks-against-autonomous-driving-vehicle-at-high-speed-and-long-distance"
+  - "the-heat-is-on-understanding-and-mitigating-vulnerabilities-of-thermal-image-perception-in-autonomous-systems"
+  - "the-vehicle-may-be-sick-denial-of-diagnostic-services-by-exploiting-the-can-transport-protocol"
+  - "canmentor-a-large-small-model-collaboration-framework-for-can-bus-intrusion-detection"
+  - "hotwire-real-world-impersonation-and-discharge-attacks-on-electric-vehicle-charging-systems"
 sources:
   - url: "https://www.usenix.org/conference/usenixsecurity21/presentation/jing"
     retrieved: 2026-11-01

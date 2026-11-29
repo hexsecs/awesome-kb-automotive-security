@@ -8,7 +8,7 @@ url: "https://books.google.com/books?id=TD8gEAAAQBAJ"
 status: "published"
 last_checked: "2026-11-01"
 created: "2026-10-31"
-updated: "2026-11-29"
+updated: 2026-11-29
 depth: "brief"
 source_list: "awesome-automotive-security"
 source_commit: "50fabd4"
@@ -20,9 +20,12 @@ sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-01
 related:
-  - automotive-cybersecurity-engineering-handbook
-  - offensive-automotive-cybersecurity
-  - tara-methodology
+  - "offensive-automotive-cybersecurity"
+  - "hacking-connected-cars"
+  - "avcdl"
+  - "making-the-magic-leap-past-nvidia-s-secure-bootchain-and-breaking-some-tesla-autopilots-along-the-way"
+  - "secure-vehicular-communication-systems-design-and-architecture"
+  - "automating-function-level-tara-for-automotive-full-lifecycle-security"
 facets: [tara, attack, tools, learning]
 ---
 

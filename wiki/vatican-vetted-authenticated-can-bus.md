@@ -8,7 +8,7 @@ url: "https://christian-rossow.de/publications/vatican-ches2016.pdf"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-01
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -21,10 +21,8 @@ sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31
 related:
-  - fingerprinting-electronic-control-units-for-vehicle-intrusion-detection
-  - error-handling-of-in-vehicle-networks-makes-them-vulnerable
-  - vulcan-efficient-component-authentication-and-software-isolation-for-automotive-control-networks
-  - can-message-authentication
+  - "cantot"
+  - "awesome-canb-ids"
 facets: [can, authentication, research]
 ---
 

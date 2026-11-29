@@ -20,15 +20,9 @@ Generated from page frontmatter by tools/ingest.py. A page may appear in more th
 - [automotive](automotive.md)
 - [iso15118](iso15118.md)
 
-## Graph orphans (7)
+## Graph orphans (1)
 
-- [Blind Trailer Shouting](blind-trailer-shouting.md)
-- [Context Aware Anomaly Detection in Automotive CAN Without Decoding](context-aware-anomaly-detection-in-automotive-can-without-decoding.md)
-- [Ford 6000CD unlock research](ford-6000cd-unlock-research.md)
-- [Hacking a head unit with malicious PNG](hacking-a-head-unit-with-malicious-png.md)
-- [Smart Bus Smart Hacking: From Free WiFi to Total Control](smart-bus-smart-hacking-from-free-wifi-to-total-control.md)
-- [The hack, the crash and two smoking barrels. (And all the times I (almost) killed an engineer.)](the-hack-the-crash-and-two-smoking-barrels-and-all-the-times-i-almost-killed-an-engineer.md)
-- [automotive](automotive.md)
+- [CANter](canter.md)
 
 ## Deepen candidates (3)
 

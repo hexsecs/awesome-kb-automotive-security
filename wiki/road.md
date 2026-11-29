@@ -8,20 +8,18 @@ url: "https://0xsam.com/road/"
 status: published
 last_checked: 2026-11-17
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Real ORNL Automotive Dynamometer CAN intrusion dataset with verified fuzzing, targeted ID, masquerade, and accelerator attacks captured on a dynamometer."
 related:
-  - a-comprehensive-guide-to-can-ids-data-and-introduction-of-the-road-dataset
-  - can-train-and-test
-  - cross-vehicle-generalisation-benchmark
-  - can-mirgu
-  - autohack
-  - car-hacking-dataset
-  - cards
-  - in-vehicle-intrusion-detection
+  - "can-mirgu"
+  - "autohack"
+  - "a-comprehensive-guide-to-can-ids-data-and-introduction-of-the-road-dataset"
+  - "on-the-real-world-applicability-of-automotive-can-intrusion-detection-systems"
+  - "robust-physical-world-attacks-on-deep-learning-visual-classification"
+  - "dirty-road-can-attack-security-of-deep-learning-based-automated-lane-centering-under-physical-world-attack"
 sources:
   - url: "https://0xsam.com/road/"
     retrieved: 2026-11-01

@@ -8,18 +8,18 @@ url: "https://github.com/riebl/artery"
 status: active
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-16
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "OMNeT++ simulation framework pairing the Vanetza ITS-G5 stack with SUMO traffic, providing the environment that most misbehavior-detection and V2X attack studies are built on."
 related:
-  - vanetza
-  - veins
-  - f2md
-  - van3twin
-  - misbehavior-detection
-  - v2verifier
+  - "vanetza"
+  - "veins"
+  - "van3twin"
+  - "f2md"
+  - "veremi-extension"
+  - "candevstudio"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

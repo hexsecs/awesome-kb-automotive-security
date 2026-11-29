@@ -8,7 +8,7 @@ url: "https://he.kendallhunt.com/product/automotive-cybersecurity-protecting-con
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: brief
 depth_note: "brief by design — book, no open primary text"
 source_list: awesome-automotive-security
@@ -20,9 +20,12 @@ sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-01
 related:
-  - automotive-cyber-security
-  - hacking-connected-cars
-  - tara-methodology
+  - "sok-how-sensor-attacks-disrupt-autonomous-vehicles-an-end-to-end-analysis-challenges-and-missed-threats"
+  - "automotive-cyber-security"
+  - "automotive-cybersecurity-engineering-handbook"
+  - "automotive-cybersecurity-an-introduction-to-iso-sae-21434"
+  - "offensive-automotive-cybersecurity"
+  - "cybersecurity-for-commercial-vehicles"
 facets: [can, ethernet, firmware, ev-charging, ivi, sensors, tara, attack, learning, standards]
 ---
 

@@ -8,18 +8,17 @@ url: "https://flipperzero.one/"
 status: active
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-16
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Handheld multi-tool with Sub-GHz capabilities for reading, saving, and transmitting key fob signals with automotive database."
 related:
-  - flipper-arf
-  - keyfob-analysis-toolkit-kat
-  - rtl-433
-  - universal-radio-hacker-urh
-  - proxmark3
-  - tesla-opener
+  - "keyfob-analysis-toolkit-kat"
+  - "flipper-arf"
+  - "can-commander"
+  - "pwn2own-automotive-2026-day-three-results-and-the-master-of-pwn"
+  - "proxmark3"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

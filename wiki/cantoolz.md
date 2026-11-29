@@ -8,21 +8,18 @@ url: "https://github.com/CANToolz/CANToolz"
 status: active
 last_checked: 2026-10-31
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Black-box CAN network analysis framework also known as YACHT with modular architecture for fuzzing and ECU discovery."
 related:
-  - caringcaribou
-  - canalyzat0r
-  - icsim
-  - savvycan
-  - diagnostic-fuzzing
-  - cantot
-  - carpunk
-  - can-injection
-  - can-availability
+  - "ocppstorm-a-comprehensive-fuzzing-tool-for-ocpp-implementations"
+  - "caringcaribou"
+  - "reversing-a-brake-ecu-firmware-update"
+  - "pedal-to-the-bare-metal"
+  - "truckdevil"
+  - "cabana"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

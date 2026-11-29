@@ -8,16 +8,18 @@ url: "https://github.com/eclipse-opensovd/classic-diagnostic-adapter"
 status: active
 last_checked: 2026-10-31
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Eclipse OpenSOVD bridge in Rust that translates SOVD (ISO 17978) requests into UDS over DoIP for legacy ECUs, with a security plugin architecture."
 related:
-  - odxtools
-  - udsoncan
-  - ecubus-pro
-  - doip
+  - "doip-sim-ecu-dsl"
+  - "automotive"
+  - "nullsec-carfuzz"
+  - "gallia"
+  - "odxtools"
+  - "obdium"
 license: "Apache-2.0"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"

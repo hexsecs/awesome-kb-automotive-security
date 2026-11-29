@@ -8,7 +8,7 @@ url: "https://zenodo.org/records/18716321"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: brief
 depth_note: "deepen candidate — full paper PDF linked, production EV compromise case study"
 source_list: awesome-automotive-security
@@ -20,9 +20,12 @@ sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-01
 related:
-  - fast-and-vulnerable-a-story-of-telematic-failures
-  - uds-seed-key
-  - the-vehicle-may-be-sick-denial-of-diagnostic-services-by-exploiting-the-can-transport-protocol
+  - "the-vehicle-may-be-sick-denial-of-diagnostic-services-by-exploiting-the-can-transport-protocol"
+  - "canvas-fast-and-inexpensive-automotive-network-mapping"
+  - "candid-a-stealthy-stepping-stone-attack-to-bypass-authentication-on-ecus"
+  - "a-survey-of-remote-automotive-attack-surfaces"
+  - "fast-furious-and-insecure-passive-keyless-entry-and-start-systems-in-modern-supercars"
+  - "cross-vehicle-generalisation-benchmark"
 facets: [diagnostics, ethernet, ev-charging, authentication, defense, research]
 ---
 

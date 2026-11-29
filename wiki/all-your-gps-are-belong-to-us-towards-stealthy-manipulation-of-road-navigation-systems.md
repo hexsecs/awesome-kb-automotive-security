@@ -8,7 +8,7 @@ url: "https://www.usenix.org/conference/usenixsecurity18/presentation/zeng"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-01
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -19,9 +19,11 @@ sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31
 related:
-  - drift-with-devil-security-of-multi-sensor-fusion-based-localization-in-high-level-autonomous-driving-under-gps-spoofing
-  - sok-how-sensor-attacks-disrupt-autonomous-vehicles-an-end-to-end-analysis-challenges-and-missed-threats
-  - physical-channel-sensor-attacks
+  - "charge-it-to-my-neighbor-a-relay-attack-on-iso-15118-plug-and-charge-payment"
+  - "a-formal-security-analysis-of-can-xl"
+  - "a-comprehensive-guide-to-can-ids-data-and-introduction-of-the-road-dataset"
+  - "sok-kicking-can-down-the-road-systematizing-can-security-knowledge"
+  - "gen5fw"
 facets: [sensors, attack, research]
 ---
 

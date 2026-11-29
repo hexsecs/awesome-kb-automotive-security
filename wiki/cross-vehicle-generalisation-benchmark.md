@@ -8,7 +8,7 @@ url: "https://github.com/obaf/Cross-Vehicle-Generalisation-of-In-Vehicle-Intrusi
 status: active
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: brief
 depth_note: "deepen candidate — substantive benchmark README with method, results and reproduction code"
 source_list: awesome-automotive-security
@@ -20,9 +20,12 @@ sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-01
 related:
-  - road
-  - can-train-and-test
-  - in-vehicle-intrusion-detection
+  - "can-train-and-test"
+  - "automated-cross-platform-reverse-engineering-of-can-bus-commands-from-mobile-apps"
+  - "fast-and-compromised-automotive-security-on-a-timer"
+  - "a-comprehensive-guide-to-can-ids-data-and-introduction-of-the-road-dataset"
+  - "a-novel-hybrid-ids-with-attack-origin-backtrace-for-in-vehicle-networks"
+  - "cicevse2024"
 facets: [can, diagnostics, xcp, simulation, ids, attack, datasets]
 ---
 

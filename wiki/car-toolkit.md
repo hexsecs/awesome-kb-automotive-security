@@ -9,20 +9,18 @@ status: maintenance
 last_checked: 2026-11-17
 status_note: "GitHub repo not archived; last push 2023-10-30."
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Python-based toolkit for automotive penetration testing with CAN suite, CARAL, and virtual test bench setup."
 related:
-  - caringcaribou
-  - icsim
-  - can-utils
-  - canhack
-  - pwnobd
-  - simulation-and-test-doubles
-  - can-injection
-  - can-availability
+  - "autofuze"
+  - "lindwurm"
+  - "canalyzat0r"
+  - "carpunk"
+  - "keyfob-analysis-toolkit-kat"
+  - "mmi3g-toolkit"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

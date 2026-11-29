@@ -8,18 +8,19 @@ url: "https://books.google.com/books?id=Rd7SDwAAQBAJ"
 status: "published"
 last_checked: "2026-11-01"
 created: "2026-10-31"
-updated: "2026-11-29"
+updated: 2026-11-29
 depth: "brief"
 source_list: "awesome-automotive-security"
 source_commit: "50fabd4"
 list_summary: "Alissa Knight, Wiley 2020. Tactics, techniques, and procedures for penetration testing, threat modelling, and risk assessment of telematics control units and infotainment systems."
 depth_note: "brief by design — book, no open primary text"
 related:
-  - the-car-hacker-s-handbook
-  - offensive-automotive-cybersecurity
-  - automotive-cybersecurity-protecting-connected-and-autonomous-vehicles
-  - external-attack-surface
-  - tara-methodology
+  - "automotive-threat-analysis-and-risk-assessment-in-practice"
+  - "automotive-threat-matrix"
+  - "building-secure-cars"
+  - "automating-function-level-tara-for-automotive-full-lifecycle-security"
+  - "autotara"
+  - "the-car-hacker-s-handbook"
 sources:
   - url: "https://www.wiley.com/en-us/-p-9781119491804"
     retrieved: 2026-11-01

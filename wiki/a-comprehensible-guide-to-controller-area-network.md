@@ -8,17 +8,19 @@ url: "https://copperhilltech.com/a-comprehensible-guide-to-controller-area-netwo
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: brief
 depth_note: "brief by design — book, no open primary text"
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Wilfried Voss, Copperhill 2005. The standard plain-language reference on CAN itself, covering frame formats, arbitration, error handling, and timing that vehicle network attacks depend on."
 related:
-  - error-handling-of-in-vehicle-networks-makes-them-vulnerable
-  - can-injection
-  - the-car-hacker-s-handbook
-  - automotive-ethernet
+  - "error-handling-of-in-vehicle-networks-makes-them-vulnerable"
+  - "automotive-ethernet"
+  - "the-car-hacker-s-handbook"
+  - "exposing-new-vulnerabilities-of-error-handling-mechanism-in-can"
+  - "silently-disabling-ecus-and-enabling-blind-attacks-on-the-can-bus"
+  - "potential-cyberattacks-on-automated-vehicles"
 sources:
   - url: "https://copperhilltech.com/a-comprehensible-guide-to-controller-area-network/"
     retrieved: 2026-11-01

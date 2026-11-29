@@ -8,7 +8,7 @@ url: "https://arxiv.org/abs/0912.5391"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-01
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -21,11 +21,12 @@ sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31
 related:
-  - securing-vehicular-ad-hoc-networks
-  - v2x-credential-management
-  - misbehavior-detection
-  - vanetza
-  - pseudonym-schemes-in-vehicular-networks-a-survey
+  - "pseudonym-schemes-in-vehicular-networks-a-survey"
+  - "securing-vehicular-ad-hoc-networks"
+  - "secoc-key-extractor"
+  - "veins"
+  - "v2verifier"
+  - "building-secure-cars"
 facets: [v2x, research]
 ---
 

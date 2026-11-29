@@ -8,18 +8,19 @@ url: "https://media.ccc.de/v/36c3-11020-vehicle_immobilization_revisited"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: brief
 depth_note: "brief by design — talk recording and slides, no paper text linked"
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Bokslag, 36C3 2019. Studies three vehicles and shows the immobilizer transponder talks to the body control module rather than the ECM, so weak authentication at either link allows an unauthorised start."
 related:
-  - dismantling-megamos-crypto-wirelessly-lockpicking-a-vehicle-immobilizer
-  - gone-in-360-seconds-hijacking-with-hitag2
-  - zephyr-reference-ecu
-  - ble-theft-auto-evaluating-the-security-of-aftermarket-ble-based-automotive-remote-control-systems
-  - rolling-code-failure-classes
+  - "zephyr-reference-ecu"
+  - "ble-theft-auto-evaluating-the-security-of-aftermarket-ble-based-automotive-remote-control-systems"
+  - "gone-in-360-seconds-hijacking-with-hitag2"
+  - "medc17-checksum-tool"
+  - "fast-and-vulnerable-a-story-of-telematic-failures"
+  - "secv-securing-connected-vehicles-with-hardware-trust-anchors"
 sources:
   - url: "https://media.ccc.de/v/36c3-11020-vehicle_immobilization_revisited"
     retrieved: 2026-11-01

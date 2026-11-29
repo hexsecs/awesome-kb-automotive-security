@@ -8,7 +8,7 @@ url: "https://arxiv.org/abs/2510.02960"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -19,13 +19,10 @@ sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31
 related:
-  - error-handling-of-in-vehicle-networks-makes-them-vulnerable
-  - canvas-fast-and-inexpensive-automotive-network-mapping
-  - fingerprinting-electronic-control-units-for-vehicle-intrusion-detection
-  - evading-voltage-based-intrusion-detection-on-automotive-can
-  - can-injection
-  - can-availability
-  - can-message-authentication
+  - "sok-the-next-frontier-in-av-security-systematizing-perception-attacks-and-the-emerging-threat-of-multi-sensor-fusion"
+  - "sok-stealing-cars-since-remote-keyless-entry-introduction-and-how-to-defend-from-it"
+  - "all-your-gps-are-belong-to-us-towards-stealthy-manipulation-of-road-navigation-systems"
+  - "exposing-new-vulnerabilities-of-error-handling-mechanism-in-can"
 facets: [can, attack, defense, research]
 ---
 

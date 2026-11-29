@@ -8,17 +8,16 @@ url: "https://github.com/FlUxIuS/V2Gdecoder"
 status: active
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Encodes and decodes EXI-compressed V2G messages on the fly, turning captured ISO 15118 exchanges into editable XML for replay and fuzzing."
 related:
-  - openv2g
-  - dsv2gshark
-  - pyplc
-  - wwcp-iso15118
-  - charging-trust-chain
+  - "dsv2gshark"
+  - "openv2g"
+  - "autohack"
+  - "checkocpp"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

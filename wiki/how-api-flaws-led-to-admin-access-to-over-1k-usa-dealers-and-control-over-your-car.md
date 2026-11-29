@@ -8,7 +8,7 @@ url: "https://media.defcon.org/DEF%20CON%2033/DEF%20CON%2033%20villages%20and%20
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: brief
 depth_note: "brief by design — conference slide deck, no separate writeup linked"
 source_list: awesome-automotive-security
@@ -20,9 +20,12 @@ sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-01
 related:
-  - fast-and-vulnerable-a-story-of-telematic-failures
-  - wir-wissen-wo-dein-auto-steht
-  - external-attack-surface
+  - "how-i-discovered-and-hacked-learning-codes-of-the-key-fob-of-a-car-assembled-in-my-country"
+  - "smart-bus-smart-hacking-from-free-wifi-to-total-control"
+  - "meet-salinas-the-first-ever-sms-commanded-car-infotainment-rat"
+  - "car-hacking-village"
+  - "modern-odometer-manipulation"
+  - "one-modem-to-brick-them-all-exploiting-vulnerabilities-in-the-ev-charging-communication"
 facets: [authentication, attack, research]
 ---
 

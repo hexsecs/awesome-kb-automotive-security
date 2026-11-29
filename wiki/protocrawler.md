@@ -8,18 +8,18 @@ url: "https://cytal.co.uk/"
 status: active
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Intelligent protocol fuzzer for SOME/IP, DoIP, UDS, and Ethernet AVB satisfying ISO/SAE 21434 testing requirements."
 related:
-  - someip-protocol-fuzzer
-  - autofuze
-  - eth-ws-someip
-  - ics-cap
-  - someip
-  - doip
+  - "uds"
+  - "autofuze"
+  - "someip-protocol-fuzzer"
+  - "doip-sim-ecu-dsl"
+  - "udsim"
+  - "nullsec-carfuzz"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

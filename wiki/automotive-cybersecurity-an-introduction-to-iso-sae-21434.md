@@ -8,17 +8,19 @@ url: "https://books.google.com/books?id=A3l0EAAAQBAJ"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: brief
 depth_note: "brief by design — book, no open primary text"
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "David Ward and Paul Wooderson, SAE International 2021. Short introduction to ISO/SAE 21434 covering cybersecurity basics, setting up a company process, and assurance and certification."
 related:
-  - automotive-threat-analysis-and-risk-assessment-in-practice
-  - automotive-cybersecurity-engineering-handbook
-  - cybersecurity-for-commercial-vehicles
-  - tara-methodology
+  - "cybersecurity-for-commercial-vehicles"
+  - "automotive-cybersecurity-engineering-handbook"
+  - "avcdl"
+  - "automotive-cybersecurity-protecting-connected-and-autonomous-vehicles"
+  - "offensive-automotive-cybersecurity"
+  - "automotive-cyber-security"
 sources:
   - url: "https://books.google.com/books?id=A3l0EAAAQBAJ"
     retrieved: 2026-11-01

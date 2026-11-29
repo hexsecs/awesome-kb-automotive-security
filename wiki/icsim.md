@@ -8,27 +8,18 @@ url: "https://github.com/zombieCraig/ICSim"
 status: active
 last_checked: 2026-10-31
 created: 2026-10-31
-updated: 2026-11-23
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Instrument Cluster Simulator for safe CAN bus security testing with virtual dashboard controls."
 related:
-  - "can-utils"
-  - "carpunk"
-  - "cantoolz"
-  - "caringcaribou"
-  - "simulation-and-test-doubles"
   - "uds-server"
+  - "webusb-can"
   - "udsim"
   - "opengarages"
-  - "car-toolkit"
-  - "can-commander"
-  - "canalyzat0r"
-  - "candevstudio"
-  - "cantot"
-  - "can-injection"
-  - "webusb-can"
+  - "lindwurm"
+  - "busmaster"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

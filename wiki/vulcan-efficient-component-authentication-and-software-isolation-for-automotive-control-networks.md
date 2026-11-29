@@ -8,17 +8,18 @@ url: "https://vanbulck.net/files/acsac17-vulcan.pdf"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-16
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Van Bulck, Muhlberg, and Piessens, ACSAC 2017. Combines message authentication with trusted-computing isolation, defending against an adversary running arbitrary code on a participating ECU."
 related:
-  - vatican-vetted-authenticated-can-bus
-  - leia-a-lightweight-authentication-protocol-for-can
-  - can-injection
-  - can-message-authentication
-  - ble-theft-auto-evaluating-the-security-of-aftermarket-ble-based-automotive-remote-control-systems
+  - "adventures-in-automotive-networks-and-control-units"
+  - "ble-theft-auto-evaluating-the-security-of-aftermarket-ble-based-automotive-remote-control-systems"
+  - "owasp-automotive-security-cheat-sheet"
+  - "leia-a-lightweight-authentication-protocol-for-can"
+  - "behavioral-residualization-for-unsupervised-intrusion-detection-in-automotive-can-networks"
+  - "survey-on-security-threats-and-protection-mechanisms-in-embedded-automotive-networks"
 sources:
   - url: "https://vanbulck.net/files/acsac17-vulcan.pdf"
     retrieved: 2026-11-01

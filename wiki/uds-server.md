@@ -8,17 +8,18 @@ url: "https://github.com/zombieCraig/uds-server"
 status: maintenance
 last_checked: 2026-10-31
 created: 2026-10-31
-updated: 2026-11-16
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "UDS ECU simulator and fuzzer for use alongside ICSim, for practising diagnostic command discovery and fuzzing scan tools."
 related:
-  - udsim
-  - icsim
-  - caringcaribou
-  - simulation-and-test-doubles
-  - doip-sim-ecu-dsl
+  - "udsim"
+  - "uds"
+  - "icsim"
+  - "iso14229"
+  - "truckdevil"
+  - "uds-firmware-extraction"
 license: "GPL-2.0"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"

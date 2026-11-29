@@ -8,17 +8,18 @@ url: "https://infocon.org/cons/DEF%20CON/DEF%20CON%2026/DEF%20CON%2026%20village
 status: published
 last_checked: 2026-11-17
 created: 2026-11-13
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: 6a8b17c
 list_summary: "Lapczynski, DEF CON 26 Car Hacking Village 2018. Walks through how UDS programming sessions, seed-key exchange, and flash routines expose ECU firmware updates to attack."
 related:
-  - car-hacking-village
-  - uds-firmware-extraction
-  - zephyr-reference-ecu
-  - openvehiclediag
-  - bootloader-stages
+  - "blind-trailer-shouting"
+  - "smart-bus-smart-hacking-from-free-wifi-to-total-control"
+  - "how-i-discovered-and-hacked-learning-codes-of-the-key-fob-of-a-car-assembled-in-my-country"
+  - "abusing-can-bus-protocol-specification-for-denial-of-service-in-embedded-systems"
+  - "the-hack-the-crash-and-two-smoking-barrels-and-all-the-times-i-almost-killed-an-engineer"
+  - "context-aware-anomaly-detection-in-automotive-can-without-decoding"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-13

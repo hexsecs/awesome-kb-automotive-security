@@ -8,18 +8,18 @@ url: "https://its.berkeley.edu/publications/potential-cyberattacks-automated-veh
 status: published
 last_checked: 2026-11-17
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Petit and Shladover, IEEE T-ITS 2015. The standard reference taxonomy of attack vectors against autonomous and cooperative automated vehicles."
 related:
-  - remote-attacks-on-automated-vehicles-sensors-experiments-on-camera-and-lidar
-  - sok-the-next-frontier-in-av-security-systematizing-perception-attacks-and-the-emerging-threat-of-multi-sensor-fusion
-  - over-the-air-compromise-of-modern-volkswagen-group-vehicles
-  - pseudonym-schemes-in-vehicular-networks-a-survey
-  - does-physical-adversarial-example-really-matter-to-autonomous-driving-towards-system-level-effect-of-adversarial-object-evasion-attack
-  - tara-methodology
+  - "remote-attacks-on-automated-vehicles-sensors-experiments-on-camera-and-lidar"
+  - "sok-the-next-frontier-in-av-security-systematizing-perception-attacks-and-the-emerging-threat-of-multi-sensor-fusion"
+  - "pseudonym-schemes-in-vehicular-networks-a-survey"
+  - "research-only-understanding-the-scope-of-automotive-cyberattacks-in-the-wild"
+  - "a-comprehensible-guide-to-controller-area-network"
+  - "contextualizing-security-and-privacy-of-software-defined-vehicles-a-literature-review-and-industry-perspectives"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

@@ -8,7 +8,7 @@ url: "https://www.zerodayinitiative.com/blog/2026/1/23/pwn2own-automotive-2026-d
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: brief
 depth_note: "brief by design — contest results blog, no technical exploit writeups"
 source_list: awesome-automotive-security
@@ -20,9 +20,12 @@ sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-01
 related:
-  - low-energy-to-high-energy-hacking-nearby-ev-chargers-over-bluetooth
-  - one-modem-to-brick-them-all-exploiting-vulnerabilities-in-the-ev-charging-communication
-  - external-attack-surface
+  - "low-energy-to-high-energy-hacking-nearby-ev-chargers-over-bluetooth"
+  - "flipper-zero"
+  - "automotive-security-research"
+  - "automotive-security-timeline"
+  - "wir-wissen-wo-dein-auto-steht"
+  - "flipper-arf"
 facets: [ev-charging, ivi, attack, research]
 ---
 

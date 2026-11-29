@@ -8,19 +8,18 @@ url: "https://github.com/cauliflowermossgrape/idrive7-8-ssh-root"
 status: active
 last_checked: 2026-11-17
 created: 2026-11-08
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: 825c8e5
 list_summary: "Enable root SSH on BMW iDrive 7/8 MGU head units over ENET via debug image flash and persistent SSH without B7F8E5 DTC, for head unit reverse engineering."
 related:
-  - mmi3g-toolkit
-  - byd-dolphin-hacking
-  - vw-flash
-  - gen5fw
-  - automated-cross-platform-reverse-engineering-of-can-bus-commands-from-mobile-apps
-  - bypassing-debug-password-protection-on-the-rh850-family
-  - ivi-runtime-privilege
+  - "mmi3g-toolkit"
+  - "byd-dolphin-hacking"
+  - "vw-flash"
+  - "gen5fw"
+  - "tc1791-can-bsl"
+  - "chimaera"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-08

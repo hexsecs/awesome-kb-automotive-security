@@ -8,11 +8,18 @@ url: "https://media.defcon.org/DEF%20CON%2033/DEF%20CON%2033%20villages%20and%20
 status: "unknown"
 last_checked: "2026-11-25"
 created: "2026-11-25"
-updated: "2026-11-25"
+updated: 2026-11-29
 depth: "stub"
 source_list: "awesome-automotive-security"
 source_commit: "645fa8f"
 list_summary: "Erazo, DEF CON 33 Car Hacking Village 2025. Demonstrates a crafted PNG backdoor in a Kia head unit running a previously undocumented RTOS, with unsigned firmware images and recoverable keys."
+related:
+  - "car-hacking-village"
+  - "how-i-discovered-and-hacked-learning-codes-of-the-key-fob-of-a-car-assembled-in-my-country"
+  - "context-aware-anomaly-detection-in-automotive-can-without-decoding"
+  - "modern-odometer-manipulation"
+  - "one-modem-to-brick-them-all-exploiting-vulnerabilities-in-the-ev-charging-communication"
+  - "passive-and-active-attacks-on-tpms-systems"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: "2026-11-25"

@@ -8,17 +8,19 @@ url: "https://ocslab.hksecurity.net/Datasets/survival-ids"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: brief
 depth_note: "brief by design — dataset catalogue and summary PDF, no full paper text linked"
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "HCRL CAN captures from a Hyundai YF Sonata, Kia Soul, and Chevrolet Spark with labelled flooding, fuzzy, and malfunction attacks."
 related:
-  - car-hacking-dataset
-  - syncan
-  - tow-ids-automotive-ethernet-intrusion-dataset
-  - in-vehicle-intrusion-detection
+  - "car-hacking-dataset"
+  - "tow-ids-automotive-ethernet-intrusion-dataset"
+  - "can-train-and-test"
+  - "chimaera"
+  - "gen5fw"
+  - "cicevse2024"
 sources:
   - url: "https://ocslab.hksecurity.net/Datasets/survival-ids"
     retrieved: 2026-11-01

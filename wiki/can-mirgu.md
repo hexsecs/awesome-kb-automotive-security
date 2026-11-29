@@ -8,7 +8,7 @@ url: "https://github.com/sampathrajapaksha/CAN-MIRGU"
 status: maintenance
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: ed4fb66
@@ -23,10 +23,12 @@ sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-01
 related:
-  - road
-  - autohack
-  - can-train-and-test
-  - in-vehicle-intrusion-detection
+  - "autohack"
+  - "road"
+  - "on-the-real-world-applicability-of-automotive-can-intrusion-detection-systems"
+  - "can-daq"
+  - "cards"
+  - "cantot"
 facets: [can, ids, attack, datasets]
 ---
 

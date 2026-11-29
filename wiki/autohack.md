@@ -8,17 +8,18 @@ url: "https://zenodo.org/records/19661006"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Multi-bus CAN dataset from a real vehicle covering C-CAN, P-CAN, and B-CAN, with physically verified fuzzing, spoofing, replay, DoS, and UDS-based attacks."
 related:
-  - can-mirgu
-  - road
-  - car-hacking-dataset
-  - vasp
-  - in-vehicle-intrusion-detection
+  - "can-mirgu"
+  - "road"
+  - "car-hacking-dataset"
+  - "veremi-extension"
+  - "cards"
+  - "v2gdecoder"
 sources:
   - url: "https://zenodo.org/records/19661006"
     retrieved: 2026-11-01

@@ -8,19 +8,18 @@ url: "https://github.com/Fraunhofer-AISEC/gallia"
 status: active
 last_checked: 2026-10-31
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Extendable automotive pentesting framework from Fraunhofer AISEC focused on UDS, with DoIP and ISO-TP transports and structured logging for reproducible scans."
 related:
-  - udsoncan
-  - iso14229
-  - caringcaribou
-  - ford-ecu-bruteforcer
-  - doip
-  - iso-tp
-  - diagnostic-fuzzing
+  - "automotive"
+  - "opensovd-classic-diagnostic-adapter"
+  - "automotive-cybersecurity-roadmap"
+  - "automotive-threat-matrix"
+  - "flipper-arf"
+  - "iso14229"
 license: "Apache-2.0"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"

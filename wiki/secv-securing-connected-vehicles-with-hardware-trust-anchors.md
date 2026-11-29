@@ -8,7 +8,7 @@ url: "https://www.ndss-symposium.org/ndss-paper/secv-securing-connected-vehicles
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-01
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -21,10 +21,11 @@ sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31
 related:
-  - remote-exploitation-of-an-unaltered-passenger-vehicle
-  - secure-firmware-updates
-  - uptane
-  - ivi-update-trust
+  - "physical-feedback-guided-reverse-analysis-of-can-action-functional-fields-in-intelligent-connected-vehicles"
+  - "securing-electric-mobility"
+  - "securing-vehicular-ad-hoc-networks"
+  - "uptane-securing-software-updates-for-automobiles"
+  - "vehicle-immobilization-revisited"
 facets: [research]
 ---
 

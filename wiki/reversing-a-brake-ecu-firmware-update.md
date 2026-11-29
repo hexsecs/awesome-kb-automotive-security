@@ -8,19 +8,18 @@ url: "https://www.usenix.org/conference/vehiclesec26/presentation/gardiner"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-16
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Gardiner, USENIX VehicleSec 2026. Reverse engineers the Bendix EC80 brake ECU's J2497 power-line updater, diffs the firmware to show a safety recall also patched security bugs, and demonstrates a write-where primitive and DoS on a bench and in a moving truck."
 related:
-  - secure-firmware-updates
-  - uds-seed-key
-  - uds-firmware-extraction
-  - vw-flash
-  - expanding-the-attack-scenarios-of-sae-j1939-a-comprehensive-analysis-of-established-and-novel-vulnerabilities-in-transport-protocol
-  - firmware-acquisition
-  - zephyr-reference-ecu
+  - "beneath-the-bonnet-a-breakdown-of-diagnostic-security"
+  - "losing-the-car-keys-wireless-phy-layer-insecurity-in-ev-charging"
+  - "zephyr-reference-ecu"
+  - "dismantling-megamos-crypto-wirelessly-lockpicking-a-vehicle-immobilizer"
+  - "cantoolz"
+  - "charge-it-to-my-neighbor-a-relay-attack-on-iso-15118-plug-and-charge-payment"
 sources:
   - url: "https://www.usenix.org/conference/vehiclesec26/presentation/gardiner"
     retrieved: 2026-11-01

@@ -8,7 +8,7 @@ url: "https://www.ndss-symposium.org/ndss-paper/the-heat-is-on-understanding-and
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-01
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -21,13 +21,12 @@ sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31
 related:
-  - remote-attacks-on-automated-vehicles-sensors-experiments-on-camera-and-lidar
-  - illusion-and-dazzle-adversarial-optical-channel-exploits-against-lidars-for-automotive-applications
-  - adversarial-sensor-attack-on-lidar-based-perception-in-autonomous-driving
-  - invisible-for-both-camera-and-lidar-security-of-multi-sensor-fusion-based-perception-in-autonomous-driving
-  - sok-how-sensor-attacks-disrupt-autonomous-vehicles-an-end-to-end-analysis-challenges-and-missed-threats
-  - sok-the-next-frontier-in-av-security-systematizing-perception-attacks-and-the-emerging-threat-of-multi-sensor-fusion
-  - physical-channel-sensor-attacks
+  - "invisible-for-both-camera-and-lidar-security-of-multi-sensor-fusion-based-perception-in-autonomous-driving"
+  - "drift-with-devil-security-of-multi-sensor-fusion-based-localization-in-high-level-autonomous-driving-under-gps-spoofing"
+  - "sok-the-next-frontier-in-av-security-systematizing-perception-attacks-and-the-emerging-threat-of-multi-sensor-fusion"
+  - "too-good-to-be-safe-tricking-lane-detection-in-autonomous-driving-with-crafted-perturbations"
+  - "security-and-privacy-vulnerabilities-of-in-car-wireless-networks-a-tire-pressure-monitoring-system-case-study"
+  - "research-only-understanding-the-scope-of-automotive-cyberattacks-in-the-wild"
 facets: [sensors, attack, defense, research]
 ---
 

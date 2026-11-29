@@ -8,15 +8,16 @@ url: "https://github.com/D4C1-Labs/Flipper-ARF"
 status: active
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-01
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Automotive-focused firmware fork for Flipper Zero supporting Keeloq, rolling codes, and VAG protocol analysis."
 related:
-  - flipper-zero
-  - keyfob-analysis-toolkit-kat
-  - rolling-code-failure-classes
+  - "flipper-zero"
+  - "keyfob-analysis-toolkit-kat"
+  - "gallia"
+  - "pwn2own-automotive-2026-day-three-results-and-the-master-of-pwn"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

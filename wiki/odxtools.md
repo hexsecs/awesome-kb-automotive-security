@@ -8,18 +8,18 @@ url: "https://github.com/mercedes-benz/odxtools"
 status: active
 last_checked: 2026-10-31
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Python toolkit for parsing ODX/PDX (ISO 22901) diagnostic databases and encoding, decoding, and snooping ECU diagnostic sessions."
 related:
-  - opensovd-classic-diagnostic-adapter
-  - udsoncan
-  - ecubus-pro
-  - vw-flash
-  - the-vehicle-may-be-sick-denial-of-diagnostic-services-by-exploiting-the-can-transport-protocol
-  - diagnostic-service-abuse
+  - "cantools"
+  - "the-vehicle-may-be-sick-denial-of-diagnostic-services-by-exploiting-the-can-transport-protocol"
+  - "opensovd-classic-diagnostic-adapter"
+  - "ecubus-pro"
+  - "beneath-the-bonnet-a-breakdown-of-diagnostic-security"
+  - "canmatrix"
 license: "MIT"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"

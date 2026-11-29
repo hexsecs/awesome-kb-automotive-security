@@ -8,7 +8,7 @@ url: "https://tudatalib.ulb.tu-darmstadt.de/handle/tudatalib/5080"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: brief
 depth_note: "brief by design — dataset deposit and artifact overview, no paper text linked"
 source_list: awesome-automotive-security
@@ -20,9 +20,12 @@ sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-01
 related:
-  - tow-ids-automotive-ethernet-intrusion-dataset
-  - road
-  - in-vehicle-intrusion-detection
+  - "tow-ids-automotive-ethernet-intrusion-dataset"
+  - "automotive-ethernet"
+  - "autohack"
+  - "can-train-and-test"
+  - "can-mirgu"
+  - "eth-ws-someip"
 facets: [can, ethernet, ids, attack, datasets]
 ---
 

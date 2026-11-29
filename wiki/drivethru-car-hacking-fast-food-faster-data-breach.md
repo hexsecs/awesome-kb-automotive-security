@@ -8,17 +8,19 @@ url: "https://citation.thinkst.com/talk/96125"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: brief
 depth_note: "brief by design — talk and slides; family-specific writeup mentioned but not linked"
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Chen et al., Black Hat Asia 2025. Attack chain against more than 24 dashcam models, delivered through a drive-through ordering flow, with an accompanying tool."
 related:
-  - plug-n-pwned-comprehensive-vulnerability-analysis-of-obd-ii-dongles
-  - donglescope
-  - over-the-air-compromise-of-modern-volkswagen-group-vehicles
-  - external-attack-surface
+  - "over-the-air-compromise-of-modern-volkswagen-group-vehicles"
+  - "back-connect-to-the-connected-car-search-for-vulnerabilities-in-the-vw-electric-car"
+  - "low-energy-to-high-energy-hacking-nearby-ev-chargers-over-bluetooth"
+  - "back-in-the-driver-s-seat-recovering-critical-data-from-tesla-autopilot-using-voltage-glitching"
+  - "pedal-to-the-bare-metal"
+  - "pwnobd"
 sources:
   - url: "https://citation.thinkst.com/talk/96125"
     retrieved: 2026-11-01

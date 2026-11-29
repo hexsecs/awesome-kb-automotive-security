@@ -8,16 +8,17 @@ url: "https://i.blackhat.com/BH-USA-26/Presentations/US-26-Scharnowski-Pedal_to_
 status: published
 last_checked: 2026-11-17
 created: 2026-11-08
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: 825c8e5
 list_summary: "Scharnowski and Covic, Black Hat USA 2026. Demonstrates rehosting and fuzzing the Tesla Wall Connector firmware to trigger a worm spreading via SWCAN."
 related:
-  - hotwire-real-world-impersonation-and-discharge-attacks-on-electric-vehicle-charging-systems
-  - low-energy-to-high-energy-hacking-nearby-ev-chargers-over-bluetooth
-  - a-survey-of-remote-automotive-attack-surfaces
-  - firmware-acquisition
+  - "low-energy-to-high-energy-hacking-nearby-ev-chargers-over-bluetooth"
+  - "drivethru-car-hacking-fast-food-faster-data-breach"
+  - "cantoolz"
+  - "ocppstorm-a-comprehensive-fuzzing-tool-for-ocpp-implementations"
+  - "making-the-magic-leap-past-nvidia-s-secure-bootchain-and-breaking-some-tesla-autopilots-along-the-way"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-08

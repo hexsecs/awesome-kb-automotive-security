@@ -8,17 +8,19 @@ url: "https://books.google.com/books?id=uTD_DwAAQBAJ"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: brief
 depth_note: "brief by design — book, no open primary text"
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Shiho Kim and Rakesh Shrestha, Springer 2020. Academic introduction to connected and autonomous vehicle security, threats, and the standardisation landscape."
 related:
-  - automotive-cybersecurity-protecting-connected-and-autonomous-vehicles
-  - v2x-credential-management
-  - fleet-cyber-challenge
-  - owasp-automotive-security-cheat-sheet
+  - "automotive-cybersecurity-protecting-connected-and-autonomous-vehicles"
+  - "automotive-cybersecurity-engineering-handbook"
+  - "a-comprehensive-guide-to-can-ids-data-and-introduction-of-the-road-dataset"
+  - "survey-on-security-threats-and-protection-mechanisms-in-embedded-automotive-networks"
+  - "automotive-cybersecurity-an-introduction-to-iso-sae-21434"
+  - "fleet-cyber-challenge"
 sources:
   - url: "https://books.google.com/books?id=uTD_DwAAQBAJ"
     retrieved: 2026-11-01

@@ -9,17 +9,16 @@ status: maintenance
 last_checked: 2026-11-17
 status_note: "GitHub repo not archived; last push 2024-04-20."
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Ghidra processor specification and language definitions for the Infineon TriCore TC1797, used to label memory regions when disassembling MED17 and similar ECU firmware."
 related:
-  - ghidra-v850
-  - medc17-checksum-tool
-  - tc1791-can-bsl
-  - firmware-acquisition
-  - bootloader-stages
+  - "ghidra-v850"
+  - "tc1791-can-bsl"
+  - "medc17-checksum-tool"
+  - "pya2l"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

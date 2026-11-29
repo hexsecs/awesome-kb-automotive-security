@@ -8,18 +8,19 @@ url: "https://citation.thinkst.com/talk/89711"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: brief
 depth_note: "brief by design — recorded briefing and abstract, no paper linked"
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Alkemade and Nassar, Black Hat USA 2024. Bluetooth attacks on three EV chargers, built from exploits demonstrated at Pwn2Own Automotive 2024."
 related:
-  - pwn2own-automotive-2026-day-three-results-and-the-master-of-pwn
-  - ocpp-charging-attacks
-  - brokenwire-wireless-disruption-of-ccs-electric-vehicle-charging
-  - over-the-air-compromise-of-modern-volkswagen-group-vehicles
-  - pedal-to-the-bare-metal
+  - "pwn2own-automotive-2026-day-three-results-and-the-master-of-pwn"
+  - "back-connect-to-the-connected-car-search-for-vulnerabilities-in-the-vw-electric-car"
+  - "over-the-air-compromise-of-modern-volkswagen-group-vehicles"
+  - "drivethru-car-hacking-fast-food-faster-data-breach"
+  - "rollback-a-new-time-agnostic-replay-attack-against-the-automotive-remote-keyless-entry-systems"
+  - "pedal-to-the-bare-metal"
 sources:
   - url: "https://citation.thinkst.com/talk/89711"
     retrieved: 2026-11-01

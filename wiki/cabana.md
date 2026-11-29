@@ -8,7 +8,7 @@ url: "https://github.com/deanlee/openpilot-cabana"
 status: "unknown"
 last_checked: "2026-11-20"
 created: "2026-11-20"
-updated: 2026-11-23
+updated: 2026-11-29
 depth: "stub"
 source_list: "awesome-automotive-security"
 source_commit: "d62c705"
@@ -19,7 +19,7 @@ related:
   - "candevstudio"
   - "canarchy"
   - "canhack"
-  - "carpunk"
+  - "cantoolz"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-20

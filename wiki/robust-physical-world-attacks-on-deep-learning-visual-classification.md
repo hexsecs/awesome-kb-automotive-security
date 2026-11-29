@@ -8,7 +8,7 @@ url: "https://arxiv.org/abs/1707.08945"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -21,13 +21,12 @@ sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31
 related:
-  - does-physical-adversarial-example-really-matter-to-autonomous-driving-towards-system-level-effect-of-adversarial-object-evasion-attack
-  - dirty-road-can-attack-security-of-deep-learning-based-automated-lane-centering-under-physical-world-attack
-  - too-good-to-be-safe-tricking-lane-detection-in-autonomous-driving-with-crafted-perturbations
-  - invisible-for-both-camera-and-lidar-security-of-multi-sensor-fusion-based-perception-in-autonomous-driving
-  - sok-how-sensor-attacks-disrupt-autonomous-vehicles-an-end-to-end-analysis-challenges-and-missed-threats
-  - sok-the-next-frontier-in-av-security-systematizing-perception-attacks-and-the-emerging-threat-of-multi-sensor-fusion
-  - physical-channel-sensor-attacks
+  - "dirty-road-can-attack-security-of-deep-learning-based-automated-lane-centering-under-physical-world-attack"
+  - "does-physical-adversarial-example-really-matter-to-autonomous-driving-towards-system-level-effect-of-adversarial-object-evasion-attack"
+  - "a-first-physical-world-trajectory-prediction-attack-via-lidar-induced-deceptions-in-autonomous-driving"
+  - "hotwire-real-world-impersonation-and-discharge-attacks-on-electric-vehicle-charging-systems"
+  - "road"
+  - "physical-feedback-guided-reverse-analysis-of-can-action-functional-fields-in-intelligent-connected-vehicles"
 facets: [attack, research]
 ---
 

@@ -8,18 +8,18 @@ url: "https://github.com/commaai/opendbc"
 status: active
 last_checked: 2026-10-31
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Python API for your car, bundling community-maintained DBC files with CAN parsing and car interface libraries for reading vehicle state and actuating controls."
 related:
-  - cantools
-  - python-can
-  - savvycan
-  - canlab
-  - obdium
-  - dbc-semantic-layer
+  - "iso15118"
+  - "python-can"
+  - "cantools"
+  - "ai-can-bus-reverse-engineering"
+  - "panda"
+  - "pya2l"
 license: MIT
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"

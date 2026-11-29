@@ -8,7 +8,7 @@ url: "https://media.ccc.de/v/38c3-wir-wissen-wo-dein-auto-steht-volksdaten-von-v
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: brief
 depth_note: "brief by design — recorded investigation talk, no separate primary text linked"
 source_list: awesome-automotive-security
@@ -20,8 +20,7 @@ sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-01
 related:
-  - how-api-flaws-led-to-admin-access-to-over-1k-usa-dealers-and-control-over-your-car
-  - external-attack-surface
+  - "pwn2own-automotive-2026-day-three-results-and-the-master-of-pwn"
 facets: [attack, research]
 ---
 

@@ -8,14 +8,18 @@ url: "https://uptane.org/papers/kuppusamy_escar_16.pdf"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-01
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Kuppusamy et al., escar Europe 2016. Extends TUF with a director role, supplier-delegated image signing, and ECU-signed vehicle version manifests, so that a partial compromise of the update system does not by itself let an attacker push malicious firmware to every ECU."
 related:
-  - secure-firmware-updates
-  - uptane
+  - "uptane"
+  - "zephyr-reference-ecu"
+  - "securing-electric-mobility"
+  - "securing-vehicular-ad-hoc-networks"
+  - "secv-securing-connected-vehicles-with-hardware-trust-anchors"
+  - "checkocpp"
 sources:
   - url: "https://uptane.org/papers/kuppusamy_escar_16.pdf"
     retrieved: 2026-11-01

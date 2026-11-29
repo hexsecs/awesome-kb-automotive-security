@@ -8,22 +8,18 @@ url: "https://arxiv.org/abs/2308.11894"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Wang et al., ICCV 2023. Measures published physical adversarial attacks against a full driving pipeline rather than the perception model alone, and finds that component-level success rarely translates into system-level effects such as traffic rule violations."
 related:
-  - invisible-for-both-camera-and-lidar-security-of-multi-sensor-fusion-based-perception-in-autonomous-driving
-  - adversarial-sensor-attack-on-lidar-based-perception-in-autonomous-driving
-  - a-first-physical-world-trajectory-prediction-attack-via-lidar-induced-deceptions-in-autonomous-driving
-  - dirty-road-can-attack-security-of-deep-learning-based-automated-lane-centering-under-physical-world-attack
-  - sok-the-next-frontier-in-av-security-systematizing-perception-attacks-and-the-emerging-threat-of-multi-sensor-fusion
-  - robust-physical-world-attacks-on-deep-learning-visual-classification
-  - sok-how-sensor-attacks-disrupt-autonomous-vehicles-an-end-to-end-analysis-challenges-and-missed-threats
-  - perspective-shift-attacks-against-optical-perception-sensors-a-novel-attack-vector-on-lidar-and-camera
-  - potential-cyberattacks-on-automated-vehicles
-  - physical-channel-sensor-attacks
+  - "adversarial-sensor-attack-on-lidar-based-perception-in-autonomous-driving"
+  - "a-first-physical-world-trajectory-prediction-attack-via-lidar-induced-deceptions-in-autonomous-driving"
+  - "robust-physical-world-attacks-on-deep-learning-visual-classification"
+  - "invisible-for-both-camera-and-lidar-security-of-multi-sensor-fusion-based-perception-in-autonomous-driving"
+  - "drift-with-devil-security-of-multi-sensor-fusion-based-localization-in-high-level-autonomous-driving-under-gps-spoofing"
+  - "on-the-realism-of-lidar-spoofing-attacks-against-autonomous-driving-vehicle-at-high-speed-and-long-distance"
 sources:
   - url: "https://arxiv.org/abs/2308.11894"
     retrieved: 2026-11-01

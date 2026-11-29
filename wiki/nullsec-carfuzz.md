@@ -8,18 +8,18 @@ url: "https://github.com/bad-antics/nullsec-carfuzz"
 status: maintenance
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Rust fuzzer for CAN, UDS, OBD-II, and DoIP with grammar-aware test generation and coverage tracking."
 related:
-  - autofuze
-  - truckdevil
-  - uds-seed-key
-  - caringcaribou
-  - diagnostic-fuzzing
-  - doip
+  - "autofuze"
+  - "opensovd-classic-diagnostic-adapter"
+  - "protocrawler"
+  - "obdium"
+  - "iso14229"
+  - "donglescope"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

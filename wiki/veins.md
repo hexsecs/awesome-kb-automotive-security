@@ -8,19 +8,18 @@ url: "https://github.com/sommer/veins"
 status: active
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Open-source vehicular network simulation framework coupling OMNeT++ and SUMO, used as the testbed for VANET and V2X security and attack studies."
 related:
-  - artery
-  - van3twin
-  - f2md
-  - vanetza
-  - misbehavior-detection
-  - simulation-and-test-doubles
-  - vasp
+  - "artery"
+  - "van3twin"
+  - "ramn"
+  - "v2verifier"
+  - "f2md"
+  - "secure-vehicular-communication-systems-design-and-architecture"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

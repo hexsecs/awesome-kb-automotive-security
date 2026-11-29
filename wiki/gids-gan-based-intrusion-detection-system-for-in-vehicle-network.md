@@ -8,7 +8,7 @@ url: "https://arxiv.org/abs/1907.07377"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-01
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -21,12 +21,12 @@ sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31
 related:
-  - fingerprinting-electronic-control-units-for-vehicle-intrusion-detection
-  - viden-attacker-identification-on-in-vehicle-networks
-  - evading-voltage-based-intrusion-detection-on-automotive-can
-  - on-the-real-world-applicability-of-automotive-can-intrusion-detection-systems
-  - a-comprehensive-guide-to-can-ids-data-and-introduction-of-the-road-dataset
-  - in-vehicle-intrusion-detection
+  - "car-hacking-dataset"
+  - "tow-ids-automotive-ethernet-intrusion-dataset"
+  - "fingerprinting-electronic-control-units-for-vehicle-intrusion-detection"
+  - "context-aware-anomaly-detection-in-automotive-can-without-decoding"
+  - "on-the-real-world-applicability-of-automotive-can-intrusion-detection-systems"
+  - "canmentor-a-large-small-model-collaboration-framework-for-can-bus-intrusion-detection"
 facets: [can, ethernet, ids, research]
 ---
 

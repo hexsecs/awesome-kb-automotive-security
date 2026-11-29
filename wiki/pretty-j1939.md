@@ -8,18 +8,18 @@ url: "https://github.com/nmfta-repo/pretty_j1939"
 status: active
 last_checked: 2026-10-31
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "NMFTA's Python library and CLI that decodes J1939 traffic from candump logs using the SAE J1939 Digital Annex, with transport protocol reassembly, filtering, JSON output, and a live terminal view."
 related:
-  - canarchy
-  - can-utils
-  - python-can
-  - expanding-the-attack-scenarios-of-sae-j1939-a-comprehensive-analysis-of-established-and-novel-vulnerabilities-in-transport-protocol
-  - fleet-cyber-challenge
-  - j1939
+  - "expanding-the-attack-scenarios-of-sae-j1939-a-comprehensive-analysis-of-established-and-novel-vulnerabilities-in-transport-protocol"
+  - "canarchy"
+  - "truckdevil"
+  - "fleet-cyber-challenge"
+  - "pycangui"
+  - "cancat"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

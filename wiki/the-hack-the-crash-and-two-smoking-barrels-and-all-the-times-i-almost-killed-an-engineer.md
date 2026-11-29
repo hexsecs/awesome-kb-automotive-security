@@ -8,11 +8,18 @@ url: "https://media.defcon.org/DEF%20CON%2032/DEF%20CON%2032%20video%20and%20sli
 status: "unknown"
 last_checked: "2026-11-24"
 created: "2026-11-24"
-updated: "2026-11-24"
+updated: 2026-11-29
 depth: "stub"
 source_list: "awesome-automotive-security"
 source_commit: "bfa5b06"
 list_summary: "Sermpinis, DEF CON 32 2024. Shows a blind-spot ECU's UDS security-access seed repeating after a reset, so one intercepted seed-key pair gives elevated access, and documents the two-year disclosure fight that followed."
+related:
+  - "automotive-flash-bootloaders-exposing-automotive-ecu-updates"
+  - "pyxcp"
+  - "beneath-the-bonnet-a-breakdown-of-diagnostic-security"
+  - "automotive-security-research"
+  - "simos18-sboot"
+  - "unlockecu"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: "2026-11-24"

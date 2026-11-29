@@ -8,14 +8,15 @@ url: "https://github.com/jglim/UnlockECU"
 status: active
 last_checked: 2026-10-31
 created: 2026-10-31
-updated: 2026-10-31
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Free seed-key unlocking tool for Bosch, Continental, Delphi, Daimler, and Marquardt ECUs without proprietary DLLs."
 related:
-  - uds-seed-key
-  - udsoncan
+  - "pyxcp"
+  - "simos18-sboot"
+  - "the-hack-the-crash-and-two-smoking-barrels-and-all-the-times-i-almost-killed-an-engineer"
 license: "MIT"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"

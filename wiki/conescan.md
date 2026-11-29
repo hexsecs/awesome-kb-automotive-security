@@ -9,17 +9,15 @@ status: maintenance
 last_checked: 2026-11-17
 status_note: "GitHub repo not archived; last push 2022-11-11."
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Automotive ECU hacking supertool for firmware dumping and manipulation via J2534 OBD interfaces."
 related:
-  - atlas
-  - udsoncan
-  - uds-firmware-extraction
-  - firmware-acquisition
-  - openvehiclediag
+  - "openvehiclediag"
+  - "byd-dolphin-hacking"
+  - "autopi"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

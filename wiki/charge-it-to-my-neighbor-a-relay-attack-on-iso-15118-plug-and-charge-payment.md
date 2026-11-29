@@ -8,7 +8,7 @@ url: "https://www.usenix.org/conference/vehiclesec26/presentation/low"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-01
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -21,11 +21,11 @@ sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31
 related:
-  - losing-the-car-keys-wireless-phy-layer-insecurity-in-ev-charging
-  - current-affairs-a-security-measurement-study-of-ccs-ev-charging-deployments
-  - brokenwire-wireless-disruption-of-ccs-electric-vehicle-charging
-  - ocpp-charging-attacks
-  - charging-trust-chain
+  - "race-to-charge-concurrency-bugs-and-state-integrity-violations-in-ev-charging-infrastructure"
+  - "all-your-gps-are-belong-to-us-towards-stealthy-manipulation-of-road-navigation-systems"
+  - "viden-attacker-identification-on-in-vehicle-networks"
+  - "plug-n-pwned-comprehensive-vulnerability-analysis-of-obd-ii-dongles"
+  - "reversing-a-brake-ecu-firmware-update"
 facets: [ev-charging, authentication, attack, research, standards]
 ---
 

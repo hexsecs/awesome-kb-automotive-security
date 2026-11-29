@@ -8,19 +8,18 @@ url: "https://github.com/dspl1236/MMI3G-Toolkit"
 status: active
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-16
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "SD-card-based toolkit for Audi/VW MMI3G head units covering boot-image extraction, reverse-engineered GEMMI protocol details, and an FSC signature-bypass technique alongside CAN diagnostic and variant-dumping tools."
 related:
-  - ic1101
-  - q50-reverse-engineering
-  - secure-firmware-updates
-  - uds-seed-key
-  - ivi-update-trust
-  - ivi-runtime-privilege
-  - idrive7-8-ssh-root
+  - "idrive7-8-ssh-root"
+  - "gen5fw"
+  - "byd-dolphin-hacking"
+  - "car-toolkit"
+  - "keyfob-analysis-toolkit-kat"
+  - "owasp-automotive-security-cheat-sheet"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

@@ -9,17 +9,18 @@ status: active
 last_checked: 2026-11-17
 status_note: "OWASP incubator project page live 2026-11-17; firmware and secure bootloader described as under development."
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "OWASP incubator project with open hardware and software for a single-board computer that acts as a CAN-to-USB interface through SocketCAN for penetration testing."
 related:
-  - ramn
-  - cantact
-  - doggie
-  - iso-tp
-  - bootloader-stages
+  - "owasp-automotive-security-cheat-sheet"
+  - "cfuc"
+  - "ramn"
+  - "doggie"
+  - "candlelight-fw"
+  - "supercan"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

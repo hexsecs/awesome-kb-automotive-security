@@ -8,7 +8,7 @@ url: "https://pure-oai.bham.ac.uk/ws/portalfiles/portal/50643148/Beneath_the_Bon
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-01
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -21,11 +21,12 @@ sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31
 related:
-  - uds-seed-key
-  - lock-it-and-still-lose-it-on-the-in-security-of-automotive-remote-keyless-entry-systems
-  - diagnostic-service-abuse
-  - calibration-plane
-  - shared-and-default-secrets
+  - "reversing-a-brake-ecu-firmware-update"
+  - "dismantling-megamos-crypto-wirelessly-lockpicking-a-vehicle-immobilizer"
+  - "can-train-and-test"
+  - "leia-a-lightweight-authentication-protocol-for-can"
+  - "the-hack-the-crash-and-two-smoking-barrels-and-all-the-times-i-almost-killed-an-engineer"
+  - "odxtools"
 facets: [can, diagnostics, firmware, research]
 ---
 

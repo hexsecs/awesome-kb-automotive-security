@@ -8,19 +8,16 @@ url: "https://nmfta.org/standards/cybersecurity/fleet-cyber-challenge/"
 status: active
 last_checked: 2026-11-17
 created: 2026-11-15
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: a570090
 list_summary: "NMFTA's free self-paced capture-the-flag lab for commercial vehicle security, with scenarios on CAN traffic analysis, ELD compromise, GPS spoofing, firmware artifacts, and telematics API credentials, needing no account to start."
 related:
-  - cybersecurity-for-commercial-vehicles
-  - drift-with-devil-security-of-multi-sensor-fusion-based-localization-in-high-level-autonomous-driving-under-gps-spoofing
-  - expanding-the-attack-scenarios-of-sae-j1939-a-comprehensive-analysis-of-established-and-novel-vulnerabilities-in-transport-protocol
-  - automotive-cyber-security
-  - pretty-j1939
-  - j1939
-  - simulation-and-test-doubles
+  - "cybersecurity-for-commercial-vehicles"
+  - "automotive-cyber-security"
+  - "pretty-j1939"
+  - "linusbconverter"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-15

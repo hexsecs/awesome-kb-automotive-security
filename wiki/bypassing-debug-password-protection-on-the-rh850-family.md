@@ -8,18 +8,15 @@ url: "https://blog.quarkslab.com/bypassing-debug-password-protection-on-the-rh85
 status: published
 last_checked: 2026-11-17
 created: 2026-11-15
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: a570090
 list_summary: "Quarkslab walkthrough of defeating the 16-byte IDCODE debug lock on Renesas RH850 ECU microcontrollers with crowbar voltage glitching, using a ChipWhisperer Husky or a low-cost Pico Glitcher."
 related:
-  - ghidra-v850
-  - back-in-the-driver-s-seat-recovering-critical-data-from-tesla-autopilot-using-voltage-glitching
-  - survey-on-security-threats-and-protection-mechanisms-in-embedded-automotive-networks
-  - ford-ecu-bruteforcer
-  - idrive7-8-ssh-root
-  - firmware-acquisition
+  - "ghidra-v850"
+  - "back-in-the-driver-s-seat-recovering-critical-data-from-tesla-autopilot-using-voltage-glitching"
+  - "ford-6000cd-unlock-research"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-15

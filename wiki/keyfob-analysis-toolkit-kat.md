@@ -8,17 +8,18 @@ url: "https://github.com/KaraZajac/KAT"
 status: maintenance
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-01
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Toolkit for analyzing, decoding, and retransmitting key fob signals with support for HackRF, RTL-SDR, and Flipper Zero."
 related:
-  - universal-radio-hacker-urh
-  - rtl-433
-  - flipper-zero
-  - flipper-arf
-  - rolling-code-failure-classes
+  - "flipper-zero"
+  - "rtl-433"
+  - "can-commander"
+  - "flipper-arf"
+  - "car-toolkit"
+  - "mmi3g-toolkit"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

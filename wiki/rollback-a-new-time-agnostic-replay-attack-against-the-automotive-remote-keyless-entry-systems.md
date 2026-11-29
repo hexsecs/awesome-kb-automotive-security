@@ -8,18 +8,18 @@ url: "https://arxiv.org/abs/2210.11923"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-16
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Csikor et al., Black Hat USA 2022. Replaying already-invalid rolling codes in sequence triggers a resynchronisation rollback, unlocking a vehicle indefinitely and defeating the countermeasure that stopped RollJam."
 related:
-  - sok-stealing-cars-since-remote-keyless-entry-introduction-and-how-to-defend-from-it
-  - lock-it-and-still-lose-it-on-the-in-security-of-automotive-remote-keyless-entry-systems
-  - gone-in-360-seconds-hijacking-with-hitag2
-  - key-fob-relay-attacks
-  - rolling-code-failure-classes
-  - how-i-discovered-and-hacked-learning-codes-of-the-key-fob-of-a-car-assembled-in-my-country
+  - "a-survey-of-remote-automotive-attack-surfaces"
+  - "sok-stealing-cars-since-remote-keyless-entry-introduction-and-how-to-defend-from-it"
+  - "lock-it-and-still-lose-it-on-the-in-security-of-automotive-remote-keyless-entry-systems"
+  - "relay-attacks-on-passive-keyless-entry-and-start-systems-in-modern-cars"
+  - "my-other-car-is-your-car-compromising-the-tesla-model-x-keyless-entry-system"
+  - "low-energy-to-high-energy-hacking-nearby-ev-chargers-over-bluetooth"
 sources:
   - url: "https://arxiv.org/abs/2210.11923"
     retrieved: 2026-11-01

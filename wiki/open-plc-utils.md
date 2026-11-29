@@ -8,17 +8,18 @@ url: "https://github.com/qca/open-plc-utils"
 status: active
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Qualcomm Atheros powerline toolkit for HomePlug AV and Green PHY devices, the standard means of inspecting and manipulating the PLC layer that CCS charging sessions run over."
 related:
-  - pyplc
-  - acccs
-  - openv2g
-  - losing-the-car-keys-wireless-phy-layer-insecurity-in-ev-charging
-  - charging-trust-chain
+  - "pyplc"
+  - "losing-the-car-keys-wireless-phy-layer-insecurity-in-ev-charging"
+  - "pwnobd"
+  - "can-utils"
+  - "a-formal-security-analysis-of-can-xl"
+  - "current-affairs-a-security-measurement-study-of-ccs-ev-charging-deployments"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

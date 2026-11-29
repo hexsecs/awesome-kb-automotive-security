@@ -8,7 +8,7 @@ url: "https://spqrlab1.github.io/papers/trippel-IEEE-oaklawn-walnut-2017.pdf"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-01
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -21,10 +21,8 @@ sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31
 related:
-  - illusion-and-dazzle-adversarial-optical-channel-exploits-against-lidars-for-automotive-applications
-  - remote-attacks-on-automated-vehicles-sensors-experiments-on-camera-and-lidar
-  - adversarial-sensor-attack-on-lidar-based-perception-in-autonomous-driving
-  - physical-channel-sensor-attacks
+  - "carpunk"
+  - "race-to-charge-concurrency-bugs-and-state-integrity-violations-in-ev-charging-infrastructure"
 facets: [sensors, tara, attack, research]
 ---
 

@@ -8,18 +8,18 @@ url: "https://arxiv.org/abs/2201.06362"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-16
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Rogers and Rasmussen, arXiv 2022. Disables an ECU with a single frame and without generating bus errors, evading the error-counting that earlier bus-off detection relies on, and adds a synchronisation method letting an attacker who cannot read the bus strike reliably."
 related:
-  - error-handling-of-in-vehicle-networks-makes-them-vulnerable
-  - exposing-new-vulnerabilities-of-error-handling-mechanism-in-can
-  - canvas-fast-and-inexpensive-automotive-network-mapping
-  - canflict-exploiting-peripheral-conflicts-for-data-link-layer-attacks-on-automotive-networks
-  - can-availability
-  - candid-a-stealthy-stepping-stone-attack-to-bypass-authentication-on-ecus
+  - "error-handling-of-in-vehicle-networks-makes-them-vulnerable"
+  - "sok-how-sensor-attacks-disrupt-autonomous-vehicles-an-end-to-end-analysis-challenges-and-missed-threats"
+  - "evading-voltage-based-intrusion-detection-on-automotive-can"
+  - "candid-a-stealthy-stepping-stone-attack-to-bypass-authentication-on-ecus"
+  - "a-comprehensible-guide-to-controller-area-network"
+  - "security-in-automotive-bus-systems"
 sources:
   - url: "https://arxiv.org/abs/2201.06362"
     retrieved: 2026-11-01

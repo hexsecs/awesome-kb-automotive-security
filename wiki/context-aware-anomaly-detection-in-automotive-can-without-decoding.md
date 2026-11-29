@@ -8,11 +8,18 @@ url: "https://media.defcon.org/DEF%20CON%2033/DEF%20CON%2033%20villages%20and%20
 status: "unknown"
 last_checked: "2026-11-25"
 created: "2026-11-25"
-updated: "2026-11-25"
+updated: 2026-11-29
 depth: "stub"
 source_list: "awesome-automotive-security"
 source_commit: "645fa8f"
 list_summary: "Rajput, DEF CON 33 Car Hacking Village 2025. Presents a deep sequence-learning approach that detects stealthy CAN attacks from raw payload timing and correlations, without decoding signal structures."
+related:
+  - "blind-trailer-shouting"
+  - "automotive-flash-bootloaders-exposing-automotive-ecu-updates"
+  - "passive-and-active-attacks-on-tpms-systems"
+  - "gids-gan-based-intrusion-detection-system-for-in-vehicle-network"
+  - "hacking-a-head-unit-with-malicious-png"
+  - "modern-odometer-manipulation"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: "2026-11-25"

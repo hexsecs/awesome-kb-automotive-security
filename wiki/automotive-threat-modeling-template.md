@@ -9,16 +9,18 @@ status: maintenance
 last_checked: 2026-11-17
 status_note: "GitHub repo not archived; last push 2020-07-10; template targets Threat Modeling Tool 2016."
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "NCC Group stencil set for the Microsoft Threat Modeling Tool, supplying vehicle-specific element types, trust boundaries, and threat rules for ECU and in-vehicle network diagrams."
 related:
-  - automotive-threat-matrix
-  - autotara
-  - avcdl
-  - tara-methodology
+  - "owasp-automotive-security-cheat-sheet"
+  - "automotive-threat-matrix"
+  - "automotive-threat-analysis-and-risk-assessment-in-practice"
+  - "securing-vehicular-ad-hoc-networks"
+  - "automotive-security-research-group-asrg"
+  - "cantot"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

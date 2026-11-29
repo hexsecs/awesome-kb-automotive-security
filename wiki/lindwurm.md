@@ -8,16 +8,18 @@ url: "https://github.com/lindwurm-can/lindwurm"
 status: active
 last_checked: 2026-10-31
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Open-source CAN bus tracing and fuzzing tool designed for penetration testing with Burp Suite-inspired workflow."
 related:
-  - canalyzat0r
-  - savvycan
-  - can-utils
-  - can-injection
+  - "car-toolkit"
+  - "caringcaribou"
+  - "autofuze"
+  - "icsim"
+  - "wwcp-iso15118"
+  - "cantact"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

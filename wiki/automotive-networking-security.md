@@ -9,7 +9,7 @@ status: active
 last_checked: 2026-11-17
 status_note: "Site live 2026-11-17; standards reference page, copyright 2012-2025."
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: brief
 depth_note: "brief by design — standards link catalogue, not a tutorial"
 source_list: awesome-automotive-security
@@ -21,8 +21,9 @@ sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-01
 related:
-  - what-is-automotive-macsec
-  - someip
+  - "automotive-security-research-group-asrg"
+  - "automotive-security-timeline"
+  - "what-is-automotive-macsec"
 facets: [ethernet, authentication, learning, standards]
 ---
 

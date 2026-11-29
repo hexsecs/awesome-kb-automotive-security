@@ -8,19 +8,18 @@ url: "https://github.com/COVESA/vsomeip"
 status: active
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-16
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "COVESA reference implementation of SOME/IP and SOME/IP-SD, used both as the target in automotive Ethernet fuzzing research and as a client for crafting service calls against production ECUs."
 related:
-  - someip-protocol-fuzzer
-  - scapy
-  - eth-ws-someip
-  - autofuze
-  - someip
-  - ics-cap
-  - automotive-ethernet
+  - "eth-ws-someip"
+  - "automotive-ethernet"
+  - "someip-protocol-fuzzer"
+  - "python-doipclient"
+  - "iso14229"
+  - "vanetza"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

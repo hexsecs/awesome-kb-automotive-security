@@ -8,17 +8,18 @@ url: "https://arxiv.org/abs/1708.08414"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-16
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Cho and Shin, ACM CCS 2017. Fingerprints transmitting ECUs by their analogue voltage signature, moving CAN defence from detecting an attack to naming the ECU responsible."
 related:
-  - fingerprinting-electronic-control-units-for-vehicle-intrusion-detection
-  - evading-voltage-based-intrusion-detection-on-automotive-can
-  - gids-gan-based-intrusion-detection-system-for-in-vehicle-network
-  - in-vehicle-intrusion-detection
-  - canvas-fast-and-inexpensive-automotive-network-mapping
+  - "error-handling-of-in-vehicle-networks-makes-them-vulnerable"
+  - "fingerprinting-electronic-control-units-for-vehicle-intrusion-detection"
+  - "canflict-exploiting-peripheral-conflicts-for-data-link-layer-attacks-on-automotive-networks"
+  - "charge-it-to-my-neighbor-a-relay-attack-on-iso-15118-plug-and-charge-payment"
+  - "a-novel-hybrid-ids-with-attack-origin-backtrace-for-in-vehicle-networks"
+  - "ghidra-v850"
 sources:
   - url: "https://arxiv.org/abs/1708.08414"
     retrieved: 2026-11-01

@@ -8,16 +8,17 @@ url: "https://github.com/ToyotaInfoTech/RAMN"
 status: active
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-01
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Resistant Automotive Miniature Network, a four-ECU CAN/CAN FD testbed on a single board with KiCad sources, CARLA closed-loop simulation, and use as the Car Hacking Village CTF platform."
 related:
-  - panda
-  - owasp-automotive-emb-60
-  - can-daq
-  - simulation-and-test-doubles
+  - "owasp-automotive-emb-60"
+  - "veins"
+  - "van3twin"
+  - "experimental-security-analysis-of-a-modern-automobile"
+  - "ciciov2024"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

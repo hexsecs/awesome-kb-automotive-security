@@ -8,20 +8,18 @@ url: "https://github.com/mdabrowski1990/uds"
 status: active
 last_checked: 2026-10-31
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Python package for ISO 14229 UDS in both client and server roles over CAN, Ethernet, LIN, FlexRay, and K-Line, usable for simulation, testing, and decoding UDS traffic."
 related:
-  - udsoncan
-  - python-can
-  - python-can-isotp
-  - python-doipclient
-  - canexplorer
-  - pycangui
-  - openvehiclediag
-  - lin-bus
+  - "uds-server"
+  - "iso14229"
+  - "doip-sim-ecu-dsl"
+  - "protocrawler"
+  - "udsim"
+  - "uds-firmware-extraction"
 license: "MIT"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"

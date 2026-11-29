@@ -8,19 +8,18 @@ url: "https://www.opengarages.org/handbook/"
 status: published
 last_checked: 2026-11-17
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Craig Smith, No Starch Press 2016. The foundational practical guide to vehicle security, covering threat modelling, CAN reverse engineering, and ECU exploitation; free to read online via Open Garages."
 related:
-  - opengarages
-  - hacking-connected-cars
-  - a-comprehensible-guide-to-controller-area-network
-  - automotive-cybersecurity-roadmap
-  - can-injection
-  - simulation-and-test-doubles
-  - tara-methodology
+  - "automotive-cybersecurity-engineering-handbook"
+  - "opengarages"
+  - "hacking-connected-cars"
+  - "offensive-automotive-cybersecurity"
+  - "a-comprehensible-guide-to-controller-area-network"
+  - "owasp-automotive-security-cheat-sheet"
 sources:
   - url: "https://www.opengarages.org/handbook/"
     retrieved: 2026-11-01

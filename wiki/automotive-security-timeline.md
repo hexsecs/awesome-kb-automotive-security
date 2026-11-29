@@ -8,17 +8,19 @@ url: "https://github.com/automotive-security/Automotive-Security-Timeline"
 status: active
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: brief
 depth_note: "brief by design — chronological index of linked security events"
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Continuously updated knowledge base of automotive cybersecurity events including vulnerability disclosures, attack demonstrations, Pwn2Own Automotive results, and supply-chain incidents."
 related:
-  - car-hacking-village
-  - awesome-vehicle-security
-  - research-only-understanding-the-scope-of-automotive-cyberattacks-in-the-wild
-  - tara-methodology
+  - "cicevse2024"
+  - "pwnobd"
+  - "research-only-understanding-the-scope-of-automotive-cyberattacks-in-the-wild"
+  - "pwn2own-automotive-2026-day-three-results-and-the-master-of-pwn"
+  - "automotive-networking-security"
+  - "automotive-security-research-group-asrg"
 sources:
   - url: "https://github.com/automotive-security/Automotive-Security-Timeline"
     retrieved: 2026-11-01

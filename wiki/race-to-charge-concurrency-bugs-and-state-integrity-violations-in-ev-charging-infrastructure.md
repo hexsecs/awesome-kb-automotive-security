@@ -8,19 +8,18 @@ url: "https://www.usenix.org/conference/vehiclesec26/presentation/lee"
 status: published
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-16
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: 61ba124
 list_summary: "Lee and Lee, USENIX VehicleSec 2026. Audits the open-source EVerest charging stack and finds 11 CVE-assigned flaws, from data races confirmed with sanitizers to logic exploits such as charging that continues after a remote stop."
 related:
-  - everest
-  - ocppstorm-a-comprehensive-fuzzing-tool-for-ocpp-implementations
-  - ocpp-charging-attacks
-  - current-affairs-a-security-measurement-study-of-ccs-ev-charging-deployments
-  - charging-trust-chain
-  - hotwire-real-world-impersonation-and-discharge-attacks-on-electric-vehicle-charging-systems
-  - ocppuzz
+  - "everest"
+  - "charge-it-to-my-neighbor-a-relay-attack-on-iso-15118-plug-and-charge-payment"
+  - "securing-electric-mobility"
+  - "ocppuzz"
+  - "walnut-waging-doubt-on-the-integrity-of-mems-accelerometers-with-acoustic-injection-attacks"
+  - "a-comprehensive-guide-to-can-ids-data-and-introduction-of-the-road-dataset"
 sources:
   - url: "https://www.usenix.org/conference/vehiclesec26/presentation/lee"
     retrieved: 2026-11-01

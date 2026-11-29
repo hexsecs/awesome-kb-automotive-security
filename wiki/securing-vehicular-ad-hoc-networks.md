@@ -8,7 +8,7 @@ url: "https://infoscience.epfl.ch/entities/publication/2976e5d8-215b-4465-834e-8
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-01
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -19,10 +19,12 @@ sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31
 related:
-  - secure-vehicular-communication-systems-design-and-architecture
-  - v2x-credential-management
-  - misbehavior-detection
-  - pseudonym-schemes-in-vehicular-networks-a-survey
+  - "secure-vehicular-communication-systems-design-and-architecture"
+  - "pseudonym-schemes-in-vehicular-networks-a-survey"
+  - "automotive-threat-modeling-template"
+  - "securing-electric-mobility"
+  - "secv-securing-connected-vehicles-with-hardware-trust-anchors"
+  - "uptane-securing-software-updates-for-automobiles"
 facets: [v2x, tara, defense, research]
 ---
 

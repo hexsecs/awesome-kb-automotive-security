@@ -8,7 +8,7 @@ url: "https://books.google.com/books/about/Automotive_Threat_Analysis_and_Risk_A
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: brief
 depth_note: "brief by design — book, no open primary text"
 source_list: awesome-automotive-security
@@ -22,10 +22,12 @@ sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-01
 related:
-  - automotive-cybersecurity-an-introduction-to-iso-sae-21434
-  - autotara
-  - automating-function-level-tara-for-automotive-full-lifecycle-security
-  - tara-methodology
+  - "automating-function-level-tara-for-automotive-full-lifecycle-security"
+  - "autotara"
+  - "automotive-cybersecurity-engineering-handbook"
+  - "hacking-connected-cars"
+  - "automotive-threat-matrix"
+  - "automotive-threat-modeling-template"
 facets: [tara, attack, tools, learning, standards]
 ---
 

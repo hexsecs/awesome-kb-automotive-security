@@ -8,7 +8,7 @@ url: "https://media.defcon.org/DEF%20CON%2033/DEF%20CON%2033%20villages%20and%20
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: brief
 depth_note: "brief by design — conference slides and recording, no separate writeup linked"
 source_list: awesome-automotive-security
@@ -20,8 +20,12 @@ sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-01
 related:
-  - back-in-the-driver-s-seat-recovering-critical-data-from-tesla-autopilot-using-voltage-glitching
-  - can-injection
+  - "how-api-flaws-led-to-admin-access-to-over-1k-usa-dealers-and-control-over-your-car"
+  - "one-modem-to-brick-them-all-exploiting-vulnerabilities-in-the-ev-charging-communication"
+  - "passive-and-active-attacks-on-tpms-systems"
+  - "blind-trailer-shouting"
+  - "context-aware-anomaly-detection-in-automotive-can-without-decoding"
+  - "hacking-a-head-unit-with-malicious-png"
 facets: [can, firmware, attack, tools, research]
 ---
 

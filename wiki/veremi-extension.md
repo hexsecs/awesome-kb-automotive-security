@@ -8,7 +8,7 @@ url: "https://github.com/josephkamel/VeReMi-Dataset"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: brief
 depth_note: "brief by design — dataset landing page and paper citation, no open paper text linked"
 source_list: awesome-automotive-security
@@ -20,8 +20,12 @@ sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-01
 related:
-  - f2md
-  - misbehavior-detection
+  - "f2md"
+  - "artery"
+  - "ciciov2024"
+  - "autohack"
+  - "gem-can"
+  - "cicevse2024"
 facets: [rf-keys, v2x, sensors, simulation, attack, tools, datasets]
 ---
 

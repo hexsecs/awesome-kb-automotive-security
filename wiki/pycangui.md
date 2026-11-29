@@ -8,19 +8,18 @@ url: "https://github.com/davhodg/pycangui"
 status: active
 last_checked: 2026-11-17
 created: 2026-11-10
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: 67533a4
 list_summary: "Graphical CAN bus tool with live trace and plots, transmit, CANopen, UDS, J1939, and XCP/CCP support on any python-can adapter, with Python scripting and simulated nodes."
 related:
-  - cancat
-  - python-can
-  - cangaroo
-  - canarchy
-  - uds
-  - canalyzat0r
-  - j1939
+  - "automotive"
+  - "python-can"
+  - "cancat"
+  - "canarchy"
+  - "canalyzat0r"
+  - "pretty-j1939"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-10

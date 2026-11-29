@@ -8,18 +8,17 @@ url: "https://github.com/OpenChargingCloud/WWCP_ISO15118"
 status: active
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "ISO 15118 implementation covering SLAC, SDP, V2GTP, -2 and -20, explicitly shipping attack vectors and penetration-testing workflows for the individual subprotocols."
 related:
-  - chargesploit
-  - dsv2gshark
-  - openv2g
-  - v2gdecoder
-  - everest
-  - charging-trust-chain
+  - "iso15118"
+  - "udsoncan"
+  - "dsv2gshark"
+  - "lindwurm"
+  - "emuocpp"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

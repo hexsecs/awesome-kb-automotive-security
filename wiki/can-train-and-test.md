@@ -8,19 +8,18 @@ url: "https://bitbucket.org/brooke-lampe/can-train-and-test/src/master/"
 status: published
 last_checked: 2026-11-17
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Labelled CAN captures from four vehicles across two manufacturers with nine attack types, split into known and unknown vehicle and attack test subsets for evaluating IDS generalisation."
 related:
-  - cross-vehicle-generalisation-benchmark
-  - car-hacking-dataset
-  - road
-  - a-comprehensive-guide-to-can-ids-data-and-introduction-of-the-road-dataset
-  - can-mirgu
-  - on-the-real-world-applicability-of-automotive-can-intrusion-detection-systems
-  - in-vehicle-intrusion-detection
+  - "cross-vehicle-generalisation-benchmark"
+  - "tow-ids-automotive-ethernet-intrusion-dataset"
+  - "survival-analysis-dataset"
+  - "beneath-the-bonnet-a-breakdown-of-diagnostic-security"
+  - "cards"
+  - "current-affairs-a-security-measurement-study-of-ccs-ev-charging-deployments"
 sources:
   - url: "https://bitbucket.org/brooke-lampe/can-train-and-test/src/master/"
     retrieved: 2026-11-01

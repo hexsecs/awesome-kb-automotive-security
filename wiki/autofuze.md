@@ -8,26 +8,18 @@ url: "https://github.com/DanAurea/AutoFuze"
 status: maintenance
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Python toolkit for fuzzing and penetration testing ECUs over UDS, XCP, SOME/IP, and OBD, across CAN, DoIP, USB, and SPI transports."
 related:
-  - pyxcp
-  - python-doipclient
-  - someip-protocol-fuzzer
-  - caringcaribou
-  - nullsec-carfuzz
-  - someip
-  - diagnostic-fuzzing
-  - calibration-plane
-  - protocrawler
-  - scapy
-  - pwnobd
-  - vsomeip
-  - canexplorer
-  - doip
+  - "automotive"
+  - "car-toolkit"
+  - "protocrawler"
+  - "canexplorer"
+  - "nullsec-carfuzz"
+  - "lindwurm"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

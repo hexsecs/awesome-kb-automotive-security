@@ -8,7 +8,7 @@ url: "https://www.unb.ca/cic/datasets/iov-dataset-2024.html"
 status: "unknown"
 last_checked: "2026-11-28"
 created: "2026-11-28"
-updated: 2026-11-28
+updated: 2026-11-29
 depth: "stub"
 source_list: "awesome-automotive-security"
 source_commit: "a43070a"
@@ -18,7 +18,6 @@ related:
   - "veremi-extension"
   - "car-hacking-dataset"
   - "gem-can"
-  - "cross-vehicle-generalisation-benchmark"
   - "ramn"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"

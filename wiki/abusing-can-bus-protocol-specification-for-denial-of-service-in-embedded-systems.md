@@ -8,17 +8,18 @@ url: "https://media.defcon.org/DEF%20CON%2031/DEF%20CON%2031%20villages/DEF%20CO
 status: published
 last_checked: 2026-11-17
 created: 2026-11-06
-updated: 2026-11-17
+updated: 2026-11-29
 depth: full
 source_list: awesome-automotive-security
 source_commit: a25e33d
 list_summary: "Petran, DEF CON 31 Car Hacking Village 2023. Shows how an out-of-range CAN data length code reaches firmware unchecked and overflows a buffer, demonstrated on a development board and a Tesla Model 3 ECU."
 related:
-  - canflict-exploiting-peripheral-conflicts-for-data-link-layer-attacks-on-automotive-networks
-  - error-handling-of-in-vehicle-networks-makes-them-vulnerable
-  - car-hacking-village
-  - the-vehicle-may-be-sick-denial-of-diagnostic-services-by-exploiting-the-can-transport-protocol
-  - can-availability
+  - "smart-bus-smart-hacking-from-free-wifi-to-total-control"
+  - "meet-salinas-the-first-ever-sms-commanded-car-infotainment-rat"
+  - "how-i-discovered-and-hacked-learning-codes-of-the-key-fob-of-a-car-assembled-in-my-country"
+  - "car-hacking-village"
+  - "blind-trailer-shouting"
+  - "automotive-flash-bootloaders-exposing-automotive-ecu-updates"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-06
