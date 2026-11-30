@@ -8,7 +8,7 @@ url: "https://github.com/iDoka/awesome-canbus"
 status: active
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: brief
 depth_note: "brief by design — curated tools and resource link list"
 source_list: awesome-automotive-security
@@ -25,6 +25,7 @@ related:
   - "awesome-ev-charging"
   - "awesome-vehicle-security"
   - "awesome-embedded-security"
+  - "can-injection"
 facets: [can, firmware, ids, tools, learning]
 ---
 

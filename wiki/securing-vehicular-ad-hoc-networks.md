@@ -8,7 +8,7 @@ url: "https://infoscience.epfl.ch/entities/publication/2976e5d8-215b-4465-834e-8
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -25,6 +25,8 @@ related:
   - "securing-electric-mobility"
   - "secv-securing-connected-vehicles-with-hardware-trust-anchors"
   - "uptane-securing-software-updates-for-automobiles"
+  - "misbehavior-detection"
+  - "v2x-credential-management"
 facets: [v2x, tara, defense, research]
 ---
 

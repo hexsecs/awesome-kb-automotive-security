@@ -8,7 +8,7 @@ url: "https://www.opengarages.org/handbook/"
 status: published
 last_checked: 2026-11-17
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,9 @@ related:
   - "offensive-automotive-cybersecurity"
   - "a-comprehensible-guide-to-controller-area-network"
   - "owasp-automotive-security-cheat-sheet"
+  - "can-injection"
+  - "simulation-and-test-doubles"
+  - "tara-methodology"
 sources:
   - url: "https://www.opengarages.org/handbook/"
     retrieved: 2026-11-01

@@ -8,7 +8,7 @@ url: "https://github.com/automotive-security/Automotive-Security-Timeline"
 status: active
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: brief
 depth_note: "brief by design — chronological index of linked security events"
 source_list: awesome-automotive-security
@@ -21,6 +21,7 @@ related:
   - "pwn2own-automotive-2026-day-three-results-and-the-master-of-pwn"
   - "automotive-networking-security"
   - "automotive-security-research-group-asrg"
+  - "tara-methodology"
 sources:
   - url: "https://github.com/automotive-security/Automotive-Security-Timeline"
     retrieved: 2026-11-01

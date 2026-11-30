@@ -8,7 +8,7 @@ url: "https://citation.thinkst.com/talk/96125"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: brief
 depth_note: "brief by design — talk and slides; family-specific writeup mentioned but not linked"
 source_list: awesome-automotive-security
@@ -21,6 +21,7 @@ related:
   - "back-in-the-driver-s-seat-recovering-critical-data-from-tesla-autopilot-using-voltage-glitching"
   - "pedal-to-the-bare-metal"
   - "pwnobd"
+  - "external-attack-surface"
 sources:
   - url: "https://citation.thinkst.com/talk/96125"
     retrieved: 2026-11-01

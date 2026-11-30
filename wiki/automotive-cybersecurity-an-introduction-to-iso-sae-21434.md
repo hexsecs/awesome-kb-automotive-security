@@ -8,7 +8,7 @@ url: "https://books.google.com/books?id=A3l0EAAAQBAJ"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: brief
 depth_note: "brief by design — book, no open primary text"
 source_list: awesome-automotive-security
@@ -21,6 +21,7 @@ related:
   - "automotive-cybersecurity-protecting-connected-and-autonomous-vehicles"
   - "offensive-automotive-cybersecurity"
   - "automotive-cyber-security"
+  - "tara-methodology"
 sources:
   - url: "https://books.google.com/books?id=A3l0EAAAQBAJ"
     retrieved: 2026-11-01

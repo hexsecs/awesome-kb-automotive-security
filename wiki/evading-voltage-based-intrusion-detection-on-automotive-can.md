@@ -8,7 +8,7 @@ url: "https://www.ndss-symposium.org/ndss-paper/evading-voltage-based-intrusion-
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,7 @@ related:
   - "behavioral-residualization-for-unsupervised-intrusion-detection-in-automotive-can-networks"
   - "on-the-real-world-applicability-of-automotive-can-intrusion-detection-systems"
   - "silently-disabling-ecus-and-enabling-blind-attacks-on-the-can-bus"
+  - "in-vehicle-intrusion-detection"
 sources:
   - url: "https://doi.org/10.14722/ndss.2021.23013"
     retrieved: 2026-11-01

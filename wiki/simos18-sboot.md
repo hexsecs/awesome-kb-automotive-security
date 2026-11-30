@@ -9,7 +9,7 @@ status: maintenance
 last_checked: 2026-11-17
 status_note: "GitHub repo not archived; last push 2022-03-18."
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -21,6 +21,11 @@ related:
   - "vw-flash"
   - "the-hack-the-crash-and-two-smoking-barrels-and-all-the-times-i-almost-killed-an-engineer"
   - "unlockecu"
+  - "bootloader-stages"
+  - "diagnostic-service-abuse"
+  - "ivi-update-trust"
+  - "secure-firmware-updates"
+  - "uds-seed-key"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

@@ -8,7 +8,7 @@ url: "https://www.usenix.org/conference/usenixsecurity20/presentation/shen"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,7 @@ related:
   - "does-physical-adversarial-example-really-matter-to-autonomous-driving-towards-system-level-effect-of-adversarial-object-evasion-attack"
   - "the-heat-is-on-understanding-and-mitigating-vulnerabilities-of-thermal-image-perception-in-autonomous-systems"
   - "sok-how-sensor-attacks-disrupt-autonomous-vehicles-an-end-to-end-analysis-challenges-and-missed-threats"
+  - "physical-channel-sensor-attacks"
 sources:
   - url: "https://www.usenix.org/conference/usenixsecurity20/presentation/shen"
     retrieved: 2026-11-01

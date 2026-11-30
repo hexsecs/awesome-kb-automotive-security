@@ -8,7 +8,7 @@ url: "https://www.usenix.org/conference/vehiclesec26/presentation/lazeski"
 status: published
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: 61ba124
@@ -20,6 +20,7 @@ related:
   - "evading-voltage-based-intrusion-detection-on-automotive-can"
   - "road"
   - "can-mirgu"
+  - "in-vehicle-intrusion-detection"
 sources:
   - url: "https://www.usenix.org/conference/vehiclesec26/presentation/lazeski"
     retrieved: 2026-11-01

@@ -8,7 +8,7 @@ url: "https://books.google.com/books/about/Automotive_Threat_Analysis_and_Risk_A
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: brief
 depth_note: "brief by design — book, no open primary text"
 source_list: awesome-automotive-security
@@ -28,6 +28,7 @@ related:
   - "hacking-connected-cars"
   - "automotive-threat-matrix"
   - "automotive-threat-modeling-template"
+  - "tara-methodology"
 facets: [tara, attack, tools, learning, standards]
 ---
 

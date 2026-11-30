@@ -8,7 +8,7 @@ url: "https://www.usenix.org/conference/usenixsecurity12/technical-sessions/pres
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -18,6 +18,8 @@ related:
   - "fast-furious-and-insecure-passive-keyless-entry-and-start-systems-in-modern-supercars"
   - "vehicle-immobilization-revisited"
   - "canvas-fast-and-inexpensive-automotive-network-mapping"
+  - "key-fob-relay-attacks"
+  - "shared-and-default-secrets"
 sources:
   - url: "https://www.usenix.org/conference/usenixsecurity12/technical-sessions/presentation/verdult"
     retrieved: 2026-11-01

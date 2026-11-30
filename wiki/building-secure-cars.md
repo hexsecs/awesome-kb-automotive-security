@@ -8,7 +8,7 @@ url: "https://books.google.com/books?id=TD8gEAAAQBAJ"
 status: "published"
 last_checked: "2026-11-01"
 created: "2026-10-31"
-updated: 2026-11-29
+updated: 2026-11-30
 depth: "brief"
 source_list: "awesome-automotive-security"
 source_commit: "50fabd4"
@@ -26,6 +26,7 @@ related:
   - "making-the-magic-leap-past-nvidia-s-secure-bootchain-and-breaking-some-tesla-autopilots-along-the-way"
   - "secure-vehicular-communication-systems-design-and-architecture"
   - "automating-function-level-tara-for-automotive-full-lifecycle-security"
+  - "tara-methodology"
 facets: [tara, attack, tools, learning]
 ---
 

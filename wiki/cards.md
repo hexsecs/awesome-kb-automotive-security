@@ -8,7 +8,7 @@ url: "https://tudatalib.ulb.tu-darmstadt.de/handle/tudatalib/5080"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: brief
 depth_note: "brief by design — dataset deposit and artifact overview, no paper text linked"
 source_list: awesome-automotive-security
@@ -26,6 +26,7 @@ related:
   - "can-train-and-test"
   - "can-mirgu"
   - "eth-ws-someip"
+  - "in-vehicle-intrusion-detection"
 facets: [can, ethernet, ids, attack, datasets]
 ---
 

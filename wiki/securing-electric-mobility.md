@@ -8,7 +8,7 @@ url: "https://shop.elsevier.com/books/securing-electric-mobility/kumari/978-0-44
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: brief
 depth_note: "brief by design — book, no open primary text"
 source_list: awesome-automotive-security
@@ -25,6 +25,7 @@ related:
   - "race-to-charge-concurrency-bugs-and-state-integrity-violations-in-ev-charging-infrastructure"
   - "securing-vehicular-ad-hoc-networks"
   - "uptane-securing-software-updates-for-automobiles"
+  - "ocpp-charging-attacks"
 facets: [ev-charging, authentication, learning]
 ---
 

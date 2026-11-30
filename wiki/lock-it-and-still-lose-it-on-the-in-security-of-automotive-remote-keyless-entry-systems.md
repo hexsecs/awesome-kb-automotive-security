@@ -8,7 +8,7 @@ url: "https://www.usenix.org/conference/usenixsecurity16/technical-sessions/pres
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,8 @@ related:
   - "fast-furious-and-insecure-passive-keyless-entry-and-start-systems-in-modern-supercars"
   - "my-other-car-is-your-car-compromising-the-tesla-model-x-keyless-entry-system"
   - "over-the-air-compromise-of-modern-volkswagen-group-vehicles"
+  - "rolling-code-failure-classes"
+  - "shared-and-default-secrets"
 sources:
   - url: "https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_garcia.pdf"
     retrieved: 2026-11-01

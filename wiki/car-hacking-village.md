@@ -8,7 +8,7 @@ url: "https://www.carhackingvillage.com/events"
 status: active
 last_checked: 2026-11-17
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,7 @@ related:
   - "abusing-can-bus-protocol-specification-for-denial-of-service-in-embedded-systems"
   - "how-api-flaws-led-to-admin-access-to-over-1k-usa-dealers-and-control-over-your-car"
   - "meet-salinas-the-first-ever-sms-commanded-car-infotainment-rat"
+  - "can-availability"
 sources:
   - url: "https://www.carhackingvillage.com/events"
     retrieved: 2026-11-01

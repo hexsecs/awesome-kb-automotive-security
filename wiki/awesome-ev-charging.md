@@ -8,7 +8,7 @@ url: "https://github.com/juherr/awesome-ev-charging"
 status: active
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: brief
 depth_note: "brief by design — charging specifications and tools link list"
 source_list: awesome-automotive-security
@@ -21,6 +21,7 @@ related:
   - "everest"
   - "awesome-canb-ids"
   - "awesome-embedded-security"
+  - "ocpp-charging-attacks"
 sources:
   - url: "https://github.com/juherr/awesome-ev-charging"
     retrieved: 2026-11-01

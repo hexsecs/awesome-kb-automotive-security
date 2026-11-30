@@ -8,7 +8,7 @@ url: "https://i.blackhat.com/EU-24/Presentations/EU-24-Parnishchev-OverTheAirVW.
 status: published
 last_checked: 2026-11-17
 created: 2026-11-07
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: 6ab6e98
@@ -20,6 +20,9 @@ related:
   - "low-energy-to-high-energy-hacking-nearby-ev-chargers-over-bluetooth"
   - "lock-it-and-still-lose-it-on-the-in-security-of-automotive-remote-keyless-entry-systems"
   - "pwnobd"
+  - "external-attack-surface"
+  - "ivi-runtime-privilege"
+  - "ivi-update-trust"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-07

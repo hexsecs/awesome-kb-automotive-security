@@ -8,7 +8,7 @@ url: "https://github.com/AutoSecurityy/Automotive-Cybersecurity-Roadmap"
 status: maintenance
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: brief
 depth_note: "brief by design — learning roadmap and resource links"
 source_list: awesome-automotive-security
@@ -26,6 +26,7 @@ related:
   - "byd-dolphin-hacking"
   - "chimaera"
   - "q50-reverse-engineering"
+  - "tara-methodology"
 facets: [can, diagnostics, iso-tp, lin, ethernet, firmware, simulation, tara, tools, learning, standards]
 ---
 

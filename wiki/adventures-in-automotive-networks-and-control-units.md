@@ -8,7 +8,7 @@ url: "https://illmatics.com/car_hacking.pdf"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,10 @@ related:
   - "survey-on-security-threats-and-protection-mechanisms-in-embedded-automotive-networks"
   - "vw-flash"
   - "illusion-and-dazzle-adversarial-optical-channel-exploits-against-lidars-for-automotive-applications"
+  - "can-availability"
+  - "can-injection"
+  - "diagnostic-service-abuse"
+  - "shared-and-default-secrets"
 sources:
   - url: "https://illmatics.com/car_hacking.pdf"
     retrieved: 2026-11-01

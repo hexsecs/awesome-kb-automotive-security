@@ -8,7 +8,7 @@ url: "https://github.com/I-CAN-hack/pq-flasher"
 status: maintenance
 last_checked: 2026-10-31
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -17,6 +17,8 @@ related:
   - "python-doipclient"
   - "python-can-isotp"
   - "openvehiclediag"
+  - "firmware-acquisition"
+  - "secure-firmware-updates"
 license: "MIT"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"

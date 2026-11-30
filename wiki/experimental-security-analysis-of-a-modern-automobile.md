@@ -8,13 +8,19 @@ url: "https://www.autosec.org/pubs/cars-oakland2010.pdf"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: deep
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Koscher et al., IEEE S&P 2010. The paper that opened the field, demonstrating that an attacker with access to any single ECU can disable the brakes and stop the engine of a moving vehicle."
 related:
   - "ramn"
+  - "can-availability"
+  - "can-injection"
+  - "diagnostic-service-abuse"
+  - "external-attack-surface"
+  - "shared-and-default-secrets"
+  - "uds-seed-key"
 sources:
   - url: "https://www.autosec.org/pubs/cars-oakland2010.pdf"
     retrieved: 2026-11-01

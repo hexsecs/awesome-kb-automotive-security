@@ -8,7 +8,7 @@ url: "https://0xsam.com/road/"
 status: published
 last_checked: 2026-11-17
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,7 @@ related:
   - "on-the-real-world-applicability-of-automotive-can-intrusion-detection-systems"
   - "robust-physical-world-attacks-on-deep-learning-visual-classification"
   - "dirty-road-can-attack-security-of-deep-learning-based-automated-lane-centering-under-physical-world-attack"
+  - "in-vehicle-intrusion-detection"
 sources:
   - url: "https://0xsam.com/road/"
     retrieved: 2026-11-01

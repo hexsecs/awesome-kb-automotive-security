@@ -8,7 +8,7 @@ url: "https://pure-oai.bham.ac.uk/ws/portalfiles/portal/50643148/Beneath_the_Bon
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -27,6 +27,10 @@ related:
   - "leia-a-lightweight-authentication-protocol-for-can"
   - "the-hack-the-crash-and-two-smoking-barrels-and-all-the-times-i-almost-killed-an-engineer"
   - "odxtools"
+  - "calibration-plane"
+  - "diagnostic-service-abuse"
+  - "shared-and-default-secrets"
+  - "uds-seed-key"
 facets: [can, diagnostics, firmware, research]
 ---
 

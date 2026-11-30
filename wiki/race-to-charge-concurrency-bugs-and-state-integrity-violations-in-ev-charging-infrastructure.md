@@ -8,7 +8,7 @@ url: "https://www.usenix.org/conference/vehiclesec26/presentation/lee"
 status: published
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: 61ba124
@@ -20,6 +20,8 @@ related:
   - "ocppuzz"
   - "walnut-waging-doubt-on-the-integrity-of-mems-accelerometers-with-acoustic-injection-attacks"
   - "a-comprehensive-guide-to-can-ids-data-and-introduction-of-the-road-dataset"
+  - "charging-trust-chain"
+  - "ocpp-charging-attacks"
 sources:
   - url: "https://www.usenix.org/conference/vehiclesec26/presentation/lee"
     retrieved: 2026-11-01

@@ -8,7 +8,7 @@ url: "https://github.com/pylessard/python-can-isotp"
 status: active
 last_checked: 2026-10-31
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,8 @@ related:
   - "python-can"
   - "cangaroo"
   - "udsoncan"
+  - "iso-tp"
+  - "uds-seed-key"
 license: MIT
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"

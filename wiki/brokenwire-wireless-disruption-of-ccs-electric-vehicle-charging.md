@@ -8,7 +8,7 @@ url: "https://www.ndss-symposium.org/ndss-paper/brokenwire-wireless-disruption-o
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,7 @@ related:
   - "current-affairs-a-security-measurement-study-of-ccs-ev-charging-deployments"
   - "securing-electric-mobility"
   - "dismantling-megamos-crypto-wirelessly-lockpicking-a-vehicle-immobilizer"
+  - "ocpp-charging-attacks"
 sources:
   - url: "https://www.ndss-symposium.org/ndss-paper/brokenwire-wireless-disruption-of-ccs-electric-vehicle-charging/"
     retrieved: 2026-11-01

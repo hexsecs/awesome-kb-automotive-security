@@ -8,7 +8,7 @@ url: "https://arxiv.org/abs/1707.08945"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -27,6 +27,7 @@ related:
   - "hotwire-real-world-impersonation-and-discharge-attacks-on-electric-vehicle-charging-systems"
   - "road"
   - "physical-feedback-guided-reverse-analysis-of-can-action-functional-fields-in-intelligent-connected-vehicles"
+  - "physical-channel-sensor-attacks"
 facets: [attack, research]
 ---
 

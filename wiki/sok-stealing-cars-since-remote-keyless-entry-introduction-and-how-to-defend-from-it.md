@@ -8,7 +8,7 @@ url: "https://www.usenix.org/conference/vehiclesec25/presentation/bianchi"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,8 @@ related:
   - "rollback-a-new-time-agnostic-replay-attack-against-the-automotive-remote-keyless-entry-systems"
   - "sok-how-sensor-attacks-disrupt-autonomous-vehicles-an-end-to-end-analysis-challenges-and-missed-threats"
   - "sok-kicking-can-down-the-road-systematizing-can-security-knowledge"
+  - "key-fob-relay-attacks"
+  - "rolling-code-failure-classes"
 sources:
   - url: "https://www.usenix.org/conference/vehiclesec25/presentation/bianchi"
     retrieved: 2026-11-01

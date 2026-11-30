@@ -8,7 +8,7 @@ url: "https://arxiv.org/abs/1708.08414"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,7 @@ related:
   - "charge-it-to-my-neighbor-a-relay-attack-on-iso-15118-plug-and-charge-payment"
   - "a-novel-hybrid-ids-with-attack-origin-backtrace-for-in-vehicle-networks"
   - "ghidra-v850"
+  - "in-vehicle-intrusion-detection"
 sources:
   - url: "https://arxiv.org/abs/1708.08414"
     retrieved: 2026-11-01

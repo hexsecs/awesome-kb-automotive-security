@@ -8,7 +8,7 @@ url: "https://books.google.com/books?id=Rd7SDwAAQBAJ"
 status: "published"
 last_checked: "2026-11-01"
 created: "2026-10-31"
-updated: 2026-11-29
+updated: 2026-11-30
 depth: "brief"
 source_list: "awesome-automotive-security"
 source_commit: "50fabd4"
@@ -21,6 +21,8 @@ related:
   - "automating-function-level-tara-for-automotive-full-lifecycle-security"
   - "autotara"
   - "the-car-hacker-s-handbook"
+  - "external-attack-surface"
+  - "tara-methodology"
 sources:
   - url: "https://www.wiley.com/en-us/-p-9781119491804"
     retrieved: 2026-11-01

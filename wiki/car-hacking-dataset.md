@@ -8,7 +8,7 @@ url: "https://ocslab.hksecurity.net/Datasets/car-hacking-dataset"
 status: published
 last_checked: 2026-11-17
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,7 @@ related:
   - "autohack"
   - "fingerprinting-electronic-control-units-for-vehicle-intrusion-detection"
   - "ciciov2024"
+  - "in-vehicle-intrusion-detection"
 sources:
   - url: "https://ocslab.hksecurity.net/Datasets/car-hacking-dataset"
     retrieved: 2026-11-01

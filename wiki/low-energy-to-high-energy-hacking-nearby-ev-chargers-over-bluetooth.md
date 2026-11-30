@@ -8,7 +8,7 @@ url: "https://citation.thinkst.com/talk/89711"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: brief
 depth_note: "brief by design — recorded briefing and abstract, no paper linked"
 source_list: awesome-automotive-security
@@ -21,6 +21,7 @@ related:
   - "drivethru-car-hacking-fast-food-faster-data-breach"
   - "rollback-a-new-time-agnostic-replay-attack-against-the-automotive-remote-keyless-entry-systems"
   - "pedal-to-the-bare-metal"
+  - "ocpp-charging-attacks"
 sources:
   - url: "https://citation.thinkst.com/talk/89711"
     retrieved: 2026-11-01

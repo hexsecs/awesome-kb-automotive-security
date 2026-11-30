@@ -8,7 +8,7 @@ url: "https://www.usenix.org/conference/usenix-security-11/comprehensive-experim
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,9 @@ related:
   - "remote-exploitation-of-an-unaltered-passenger-vehicle"
   - "expanding-the-attack-scenarios-of-sae-j1939-a-comprehensive-analysis-of-established-and-novel-vulnerabilities-in-transport-protocol"
   - "plug-n-pwned-comprehensive-vulnerability-analysis-of-obd-ii-dongles"
+  - "can-injection"
+  - "diagnostic-service-abuse"
+  - "external-attack-surface"
 sources:
   - url: "https://www.usenix.org/conference/usenix-security-11/comprehensive-experimental-analyses-automotive-attack-surfaces"
     retrieved: 2026-11-01

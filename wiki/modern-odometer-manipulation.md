@@ -8,7 +8,7 @@ url: "https://media.defcon.org/DEF%20CON%2033/DEF%20CON%2033%20villages%20and%20
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: brief
 depth_note: "brief by design — conference slides and recording, no separate writeup linked"
 source_list: awesome-automotive-security
@@ -26,6 +26,7 @@ related:
   - "blind-trailer-shouting"
   - "context-aware-anomaly-detection-in-automotive-can-without-decoding"
   - "hacking-a-head-unit-with-malicious-png"
+  - "can-injection"
 facets: [can, firmware, attack, tools, research]
 ---
 

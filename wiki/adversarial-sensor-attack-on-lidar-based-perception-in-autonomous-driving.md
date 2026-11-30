@@ -8,7 +8,7 @@ url: "https://arxiv.org/abs/1907.06826"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,7 @@ related:
   - "on-the-realism-of-lidar-spoofing-attacks-against-autonomous-driving-vehicle-at-high-speed-and-long-distance"
   - "illusion-and-dazzle-adversarial-optical-channel-exploits-against-lidars-for-automotive-applications"
   - "perspective-shift-attacks-against-optical-perception-sensors-a-novel-attack-vector-on-lidar-and-camera"
+  - "physical-channel-sensor-attacks"
 sources:
   - url: "https://arxiv.org/abs/1907.06826"
     retrieved: 2026-11-01

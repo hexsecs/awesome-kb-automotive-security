@@ -8,7 +8,7 @@ url: "https://www.usenix.org/conference/usenixsecurity16/technical-sessions/pres
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,7 @@ related:
   - "evading-voltage-based-intrusion-detection-on-automotive-can"
   - "canmentor-a-large-small-model-collaboration-framework-for-can-bus-intrusion-detection"
   - "car-hacking-dataset"
+  - "in-vehicle-intrusion-detection"
 sources:
   - url: "https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_cho.pdf"
     retrieved: 2026-11-01

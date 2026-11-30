@@ -9,12 +9,15 @@ status: published
 last_checked: 2026-11-17
 status_note: "CEUR-WS Vol-3962 paper69; PDF reachable and title verified 2026-11-17; completed paper."
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
 list_summary: "Intrusion detection system for CAN and CAN-FD that detects drop-and-spoof attacks using frequency analysis of frame intervals."
 related:
+  - "can-availability"
+  - "can-injection"
+  - "in-vehicle-intrusion-detection"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

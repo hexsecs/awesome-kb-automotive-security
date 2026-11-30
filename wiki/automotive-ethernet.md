@@ -8,7 +8,7 @@ url: "https://books.google.com/books?vid=ISBN9781108841955"
 status: published
 last_checked: 2026-11-17
 created: 2026-11-05
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: 082afab
@@ -20,6 +20,7 @@ related:
   - "a-comprehensible-guide-to-controller-area-network"
   - "eth-ws-someip"
   - "ics-cap"
+  - "someip"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-05

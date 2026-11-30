@@ -8,7 +8,7 @@ url: "https://arxiv.org/abs/2210.11923"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,8 @@ related:
   - "relay-attacks-on-passive-keyless-entry-and-start-systems-in-modern-cars"
   - "my-other-car-is-your-car-compromising-the-tesla-model-x-keyless-entry-system"
   - "low-energy-to-high-energy-hacking-nearby-ev-chargers-over-bluetooth"
+  - "key-fob-relay-attacks"
+  - "rolling-code-failure-classes"
 sources:
   - url: "https://arxiv.org/abs/2210.11923"
     retrieved: 2026-11-01

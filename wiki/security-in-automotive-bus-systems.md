@@ -8,7 +8,7 @@ url: "https://www.weimerskirch.org/files/WolfEtAl_SecureBus.pdf"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,8 @@ related:
   - "autopi"
   - "caringcaribou"
   - "silently-disabling-ecus-and-enabling-blind-attacks-on-the-can-bus"
+  - "can-injection"
+  - "lin-bus"
 sources:
   - url: "https://www.weimerskirch.org/files/WolfEtAl_SecureBus.pdf"
     retrieved: 2026-11-01

@@ -8,7 +8,7 @@ url: "https://ocslab.hksecurity.net/Datasets/survival-ids"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: brief
 depth_note: "brief by design — dataset catalogue and summary PDF, no full paper text linked"
 source_list: awesome-automotive-security
@@ -21,6 +21,7 @@ related:
   - "chimaera"
   - "gen5fw"
   - "cicevse2024"
+  - "in-vehicle-intrusion-detection"
 sources:
   - url: "https://ocslab.hksecurity.net/Datasets/survival-ids"
     retrieved: 2026-11-01

@@ -8,7 +8,7 @@ url: "https://www.usenix.org/conference/usenixsecurity21/presentation/jing"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,7 @@ related:
   - "the-vehicle-may-be-sick-denial-of-diagnostic-services-by-exploiting-the-can-transport-protocol"
   - "canmentor-a-large-small-model-collaboration-framework-for-can-bus-intrusion-detection"
   - "hotwire-real-world-impersonation-and-discharge-attacks-on-electric-vehicle-charging-systems"
+  - "physical-channel-sensor-attacks"
 sources:
   - url: "https://www.usenix.org/conference/usenixsecurity21/presentation/jing"
     retrieved: 2026-11-01

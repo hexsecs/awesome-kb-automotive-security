@@ -8,7 +8,7 @@ url: "https://www.ndss-symposium.org/ndss-paper/automating-function-level-tara-f
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,7 @@ related:
   - "avcdl"
   - "security-autodesigner"
   - "building-secure-cars"
+  - "tara-methodology"
 sources:
   - url: "https://www.ndss-symposium.org/ndss-paper/automating-function-level-tara-for-automotive-full-lifecycle-security/"
     retrieved: 2026-11-01

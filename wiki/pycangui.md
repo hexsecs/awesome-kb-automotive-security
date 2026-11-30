@@ -8,7 +8,7 @@ url: "https://github.com/davhodg/pycangui"
 status: active
 last_checked: 2026-11-17
 created: 2026-11-10
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: 67533a4
@@ -20,6 +20,7 @@ related:
   - "canarchy"
   - "canalyzat0r"
   - "pretty-j1939"
+  - "j1939"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-10

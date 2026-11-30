@@ -8,7 +8,7 @@ url: "https://media.ccc.de/v/37c3-12144-back_in_the_driver_s_seat_recovering_cri
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: brief
 depth_note: "brief by design — talk recording and slides, no released exploit artifact"
 source_list: awesome-automotive-security
@@ -21,6 +21,7 @@ related:
   - "bypassing-debug-password-protection-on-the-rh850-family"
   - "drivethru-car-hacking-fast-food-faster-data-breach"
   - "canflict-exploiting-peripheral-conflicts-for-data-link-layer-attacks-on-automotive-networks"
+  - "firmware-acquisition"
 sources:
   - url: "https://media.ccc.de/v/37c3-12144-back_in_the_driver_s_seat_recovering_critical_data_from_tesla_autopilot_using_voltage_glitching"
     retrieved: 2026-11-01

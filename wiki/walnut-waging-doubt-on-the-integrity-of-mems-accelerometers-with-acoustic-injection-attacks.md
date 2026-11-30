@@ -8,7 +8,7 @@ url: "https://spqrlab1.github.io/papers/trippel-IEEE-oaklawn-walnut-2017.pdf"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -23,6 +23,7 @@ sources:
 related:
   - "carpunk"
   - "race-to-charge-concurrency-bugs-and-state-integrity-violations-in-ev-charging-infrastructure"
+  - "physical-channel-sensor-attacks"
 facets: [sensors, tara, attack, research]
 ---
 

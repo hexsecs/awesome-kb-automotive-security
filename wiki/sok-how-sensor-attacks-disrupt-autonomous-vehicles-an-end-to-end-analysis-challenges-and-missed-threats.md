@@ -8,7 +8,7 @@ url: "https://arxiv.org/abs/2509.11120"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,7 @@ related:
   - "sok-stealing-cars-since-remote-keyless-entry-introduction-and-how-to-defend-from-it"
   - "physical-feedback-guided-reverse-analysis-of-can-action-functional-fields-in-intelligent-connected-vehicles"
   - "silently-disabling-ecus-and-enabling-blind-attacks-on-the-can-bus"
+  - "physical-channel-sensor-attacks"
 sources:
   - url: "https://arxiv.org/abs/2509.11120"
     retrieved: 2026-11-01

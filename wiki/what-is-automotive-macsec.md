@@ -8,7 +8,7 @@ url: "https://youtu.be/5QiHmMoJCOE"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: brief
 depth_note: "brief by design — vendor training video, no written technical source linked"
 source_list: awesome-automotive-security
@@ -22,6 +22,7 @@ sources:
 related:
   - "automotive-networking-security"
   - "automotive-security-research-group-asrg"
+  - "someip"
 facets: [ethernet, learning]
 ---
 

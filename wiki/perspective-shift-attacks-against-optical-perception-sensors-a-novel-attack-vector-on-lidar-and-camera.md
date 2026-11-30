@@ -8,7 +8,7 @@ url: "https://www.usenix.org/conference/vehiclesec26/presentation/calipari"
 status: published
 last_checked: 2026-11-17
 created: 2026-11-03
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: 43fd1f2
@@ -20,6 +20,7 @@ related:
   - "adversarial-sensor-attack-on-lidar-based-perception-in-autonomous-driving"
   - "on-the-realism-of-lidar-spoofing-attacks-against-autonomous-driving-vehicle-at-high-speed-and-long-distance"
   - "expanding-the-attack-scenarios-of-sae-j1939-a-comprehensive-analysis-of-established-and-novel-vulnerabilities-in-transport-protocol"
+  - "physical-channel-sensor-attacks"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-03

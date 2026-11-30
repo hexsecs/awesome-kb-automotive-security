@@ -8,7 +8,7 @@ url: "https://github.com/FlUxIuS/V2Gdecoder"
 status: active
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -18,6 +18,7 @@ related:
   - "openv2g"
   - "autohack"
   - "checkocpp"
+  - "charging-trust-chain"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

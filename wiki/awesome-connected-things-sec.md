@@ -8,7 +8,7 @@ url: "https://github.com/V33RU/awesome-connected-things-sec"
 status: active
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: brief
 depth_note: "brief by design — curated cross-domain security link list"
 source_list: awesome-automotive-security
@@ -26,6 +26,7 @@ related:
   - "awesome-canb-ids"
   - "awesome-embedded-security"
   - "physical-feedback-guided-reverse-analysis-of-can-action-functional-fields-in-intelligent-connected-vehicles"
+  - "firmware-acquisition"
 facets: [can, firmware, learning]
 ---
 

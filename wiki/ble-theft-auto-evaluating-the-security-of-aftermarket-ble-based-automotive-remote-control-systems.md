@@ -8,7 +8,7 @@ url: "https://cseweb.ucsd.edu/~schulman/docs/sec26-bletheftauto.pdf"
 status: published
 last_checked: 2026-11-17
 created: 2026-11-14
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: 46f5cc7
@@ -20,6 +20,7 @@ related:
   - "vehicle-immobilization-revisited"
   - "candid-a-stealthy-stepping-stone-attack-to-bypass-authentication-on-ecus"
   - "vulcan-efficient-component-authentication-and-software-isolation-for-automotive-control-networks"
+  - "key-fob-relay-attacks"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-14

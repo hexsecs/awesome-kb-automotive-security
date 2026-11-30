@@ -8,7 +8,7 @@ url: "https://media.defcon.org/DEF%20CON%2031/DEF%20CON%2031%20villages/DEF%20CO
 status: published
 last_checked: 2026-11-17
 created: 2026-11-06
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: a25e33d
@@ -20,6 +20,7 @@ related:
   - "car-hacking-village"
   - "blind-trailer-shouting"
   - "automotive-flash-bootloaders-exposing-automotive-ecu-updates"
+  - "can-availability"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-06

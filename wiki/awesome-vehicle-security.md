@@ -8,7 +8,7 @@ url: "https://github.com/jaredthecoder/awesome-vehicle-security"
 status: active
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,8 @@ related:
   - "awesome-canb-ids"
   - "awesome-embedded-security"
   - "truckdevil"
+  - "can-injection"
+  - "external-attack-surface"
 sources:
   - url: "https://github.com/jaredthecoder/awesome-vehicle-security"
     retrieved: 2026-11-01

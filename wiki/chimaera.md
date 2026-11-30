@@ -9,7 +9,7 @@ status: published
 last_checked: 2026-11-17
 status_note: "Crossref: journal article published 2024-05-08, doi 10.1007/s11416-024-00522-4; Springer page bot-blocked, metadata verified."
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -21,6 +21,8 @@ related:
   - "survival-analysis-dataset"
   - "automotive-cybersecurity-roadmap"
   - "idrive7-8-ssh-root"
+  - "ivi-update-trust"
+  - "secure-firmware-updates"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

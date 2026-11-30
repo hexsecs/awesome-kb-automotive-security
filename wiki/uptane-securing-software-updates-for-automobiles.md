@@ -8,7 +8,7 @@ url: "https://uptane.org/papers/kuppusamy_escar_16.pdf"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,7 @@ related:
   - "securing-vehicular-ad-hoc-networks"
   - "secv-securing-connected-vehicles-with-hardware-trust-anchors"
   - "checkocpp"
+  - "secure-firmware-updates"
 sources:
   - url: "https://uptane.org/papers/kuppusamy_escar_16.pdf"
     retrieved: 2026-11-01

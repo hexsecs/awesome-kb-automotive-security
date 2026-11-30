@@ -8,7 +8,7 @@ url: "https://www.usenix.org/conference/usenixsecurity10/security-and-privacy-vu
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,7 @@ related:
   - "current-affairs-a-security-measurement-study-of-ccs-ev-charging-deployments"
   - "donglescope"
   - "the-heat-is-on-understanding-and-mitigating-vulnerabilities-of-thermal-image-perception-in-autonomous-systems"
+  - "external-attack-surface"
 sources:
   - url: "https://www.usenix.org/conference/usenixsecurity10/security-and-privacy-vulnerabilities-car-wireless-networks-tire-pressure"
     retrieved: 2026-11-01

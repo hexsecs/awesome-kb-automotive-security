@@ -8,7 +8,7 @@ url: "https://media.defcon.org/DEF%20CON%2032/DEF%20CON%2032%20villages/DEF%20CO
 status: published
 last_checked: 2026-11-17
 created: 2026-11-13
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: 6a8b17c
@@ -20,6 +20,7 @@ related:
   - "abusing-can-bus-protocol-specification-for-denial-of-service-in-embedded-systems"
   - "meet-salinas-the-first-ever-sms-commanded-car-infotainment-rat"
   - "automotive-flash-bootloaders-exposing-automotive-ecu-updates"
+  - "rolling-code-failure-classes"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-13

@@ -8,7 +8,7 @@ url: "https://zenodo.org/records/18714273"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: brief
 depth_note: "deepen candidate — full paper PDF linked, timing method and ECU results"
 source_list: awesome-automotive-security
@@ -21,6 +21,7 @@ related:
   - "ble-theft-auto-evaluating-the-security-of-aftermarket-ble-based-automotive-remote-control-systems"
   - "silently-disabling-ecus-and-enabling-blind-attacks-on-the-can-bus"
   - "canvas-fast-and-inexpensive-automotive-network-mapping"
+  - "uds-seed-key"
 sources:
   - url: "https://zenodo.org/records/18714273"
     retrieved: 2026-11-01

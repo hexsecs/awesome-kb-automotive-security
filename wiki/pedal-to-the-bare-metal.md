@@ -8,7 +8,7 @@ url: "https://i.blackhat.com/BH-USA-26/Presentations/US-26-Scharnowski-Pedal_to_
 status: published
 last_checked: 2026-11-17
 created: 2026-11-08
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: 825c8e5
@@ -19,6 +19,7 @@ related:
   - "cantoolz"
   - "ocppstorm-a-comprehensive-fuzzing-tool-for-ocpp-implementations"
   - "making-the-magic-leap-past-nvidia-s-secure-bootchain-and-breaking-some-tesla-autopilots-along-the-way"
+  - "firmware-acquisition"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-08

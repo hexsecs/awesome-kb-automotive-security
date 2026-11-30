@@ -8,7 +8,7 @@ url: "https://arxiv.org/abs/1907.07377"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -27,6 +27,7 @@ related:
   - "context-aware-anomaly-detection-in-automotive-can-without-decoding"
   - "on-the-real-world-applicability-of-automotive-can-intrusion-detection-systems"
   - "canmentor-a-large-small-model-collaboration-framework-for-can-bus-intrusion-detection"
+  - "in-vehicle-intrusion-detection"
 facets: [can, ethernet, ids, research]
 ---
 

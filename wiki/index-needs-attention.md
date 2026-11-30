@@ -20,9 +20,9 @@ Generated from page frontmatter by tools/ingest.py. A page may appear in more th
 - [automotive](automotive.md)
 - [iso15118](iso15118.md)
 
-## Graph orphans (1)
+## Graph orphans (0)
 
-- [CANter](canter.md)
+_None._
 
 ## Deepen candidates (3)
 

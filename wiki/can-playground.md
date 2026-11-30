@@ -8,7 +8,7 @@ url: "https://github.com/numbpill3d/can-playground"
 status: active
 last_checked: 2026-11-17
 created: 2026-11-15
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: 87fdec8
@@ -20,6 +20,7 @@ related:
   - "canlab"
   - "cantools"
   - "obdium"
+  - "dbc-semantic-layer"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-15

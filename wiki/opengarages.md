@@ -9,7 +9,7 @@ status: active
 last_checked: 2026-11-17
 status_note: "Site live 2026-11-17; Car Hacker's Handbook and HW Bridge documentation available."
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: brief
 depth_note: "brief by design — community landing page; handbook and simulator have their own pages"
 source_list: awesome-automotive-security
@@ -18,6 +18,7 @@ list_summary: "Open vehicle research collective behind the Car Hacker's Handbook
 related:
   - "the-car-hacker-s-handbook"
   - "icsim"
+  - "simulation-and-test-doubles"
 sources:
   - url: "https://www.opengarages.org/"
     retrieved: 2026-11-01

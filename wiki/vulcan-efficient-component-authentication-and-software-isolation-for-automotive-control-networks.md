@@ -8,7 +8,7 @@ url: "https://vanbulck.net/files/acsac17-vulcan.pdf"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,8 @@ related:
   - "leia-a-lightweight-authentication-protocol-for-can"
   - "behavioral-residualization-for-unsupervised-intrusion-detection-in-automotive-can-networks"
   - "survey-on-security-threats-and-protection-mechanisms-in-embedded-automotive-networks"
+  - "can-injection"
+  - "can-message-authentication"
 sources:
   - url: "https://vanbulck.net/files/acsac17-vulcan.pdf"
     retrieved: 2026-11-01

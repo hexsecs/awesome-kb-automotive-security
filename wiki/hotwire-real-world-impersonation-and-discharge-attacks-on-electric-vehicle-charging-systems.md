@@ -8,7 +8,7 @@ url: "https://www.usenix.org/conference/woot26/presentation/chen"
 status: published
 last_checked: 2026-11-17
 created: 2026-11-12
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: 058bc80
@@ -20,6 +20,7 @@ related:
   - "relay-attacks-on-passive-keyless-entry-and-start-systems-in-modern-cars"
   - "dirty-road-can-attack-security-of-deep-learning-based-automated-lane-centering-under-physical-world-attack"
   - "too-good-to-be-safe-tricking-lane-detection-in-autonomous-driving-with-crafted-perturbations"
+  - "charging-trust-chain"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-12

@@ -8,7 +8,7 @@ url: "https://dl.acm.org/doi/10.1145/2976749.2978302"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,8 @@ related:
   - "canflict-exploiting-peripheral-conflicts-for-data-link-layer-attacks-on-automotive-networks"
   - "a-comprehensible-guide-to-controller-area-network"
   - "a-novel-hybrid-ids-with-attack-origin-backtrace-for-in-vehicle-networks"
+  - "can-availability"
+  - "can-injection"
 sources:
   - url: "https://rtcl.eecs.umich.edu/rtclweb/assets/publications/2016/ktcho_busoff_CCS_16.pdf"
     retrieved: 2026-11-01

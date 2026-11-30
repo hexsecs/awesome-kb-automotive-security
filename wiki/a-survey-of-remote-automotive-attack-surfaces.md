@@ -8,7 +8,7 @@ url: "https://illmatics.com/remote%20attack%20surfaces.pdf"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,7 @@ related:
   - "remote-attacks-on-automated-vehicles-sensors-experiments-on-camera-and-lidar"
   - "fast-and-compromised-automotive-security-on-a-timer"
   - "dirty-road-can-attack-security-of-deep-learning-based-automated-lane-centering-under-physical-world-attack"
+  - "external-attack-surface"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

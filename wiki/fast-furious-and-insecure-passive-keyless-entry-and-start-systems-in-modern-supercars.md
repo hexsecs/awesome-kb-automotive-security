@@ -8,7 +8,7 @@ url: "https://tches.iacr.org/index.php/TCHES/article/view/8289"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,7 @@ related:
   - "gone-in-360-seconds-hijacking-with-hitag2"
   - "lock-it-and-still-lose-it-on-the-in-security-of-automotive-remote-keyless-entry-systems"
   - "fast-and-compromised-automotive-security-on-a-timer"
+  - "key-fob-relay-attacks"
 sources:
   - url: "https://tches.iacr.org/index.php/TCHES/article/view/8289"
     retrieved: 2026-11-01

@@ -8,7 +8,7 @@ url: "https://github.com/jongchan-hong/OCPPuzz"
 status: active
 last_checked: 2026-11-17
 created: 2026-11-14
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: 46f5cc7
@@ -20,6 +20,8 @@ related:
   - "truckdevil"
   - "race-to-charge-concurrency-bugs-and-state-integrity-violations-in-ev-charging-infrastructure"
   - "checkocpp"
+  - "diagnostic-fuzzing"
+  - "ocpp-charging-attacks"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-14

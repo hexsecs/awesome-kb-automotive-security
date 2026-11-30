@@ -8,7 +8,7 @@ url: "https://www.usenix.org/conference/usenixsecurity15/technical-sessions/pres
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,8 @@ related:
   - "brokenwire-wireless-disruption-of-ccs-electric-vehicle-charging"
   - "atlas"
   - "ic1101"
+  - "key-fob-relay-attacks"
+  - "shared-and-default-secrets"
 sources:
   - url: "https://www.usenix.org/conference/usenixsecurity15/technical-sessions/presentation/verdult"
     retrieved: 2026-11-01

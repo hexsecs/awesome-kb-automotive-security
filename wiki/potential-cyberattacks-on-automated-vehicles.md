@@ -8,7 +8,7 @@ url: "https://its.berkeley.edu/publications/potential-cyberattacks-automated-veh
 status: published
 last_checked: 2026-11-17
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,7 @@ related:
   - "research-only-understanding-the-scope-of-automotive-cyberattacks-in-the-wild"
   - "a-comprehensible-guide-to-controller-area-network"
   - "contextualizing-security-and-privacy-of-software-defined-vehicles-a-literature-review-and-industry-perspectives"
+  - "tara-methodology"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

@@ -8,7 +8,7 @@ url: "https://arxiv.org/abs/2201.06362"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,7 @@ related:
   - "candid-a-stealthy-stepping-stone-attack-to-bypass-authentication-on-ecus"
   - "a-comprehensible-guide-to-controller-area-network"
   - "security-in-automotive-bus-systems"
+  - "can-availability"
 sources:
   - url: "https://arxiv.org/abs/2201.06362"
     retrieved: 2026-11-01

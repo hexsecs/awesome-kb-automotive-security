@@ -8,7 +8,7 @@ url: "https://www.ndss-symposium.org/ndss-paper/the-heat-is-on-understanding-and
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -27,6 +27,7 @@ related:
   - "too-good-to-be-safe-tricking-lane-detection-in-autonomous-driving-with-crafted-perturbations"
   - "security-and-privacy-vulnerabilities-of-in-car-wireless-networks-a-tire-pressure-monitoring-system-case-study"
   - "research-only-understanding-the-scope-of-automotive-cyberattacks-in-the-wild"
+  - "physical-channel-sensor-attacks"
 facets: [sensors, attack, defense, research]
 ---
 

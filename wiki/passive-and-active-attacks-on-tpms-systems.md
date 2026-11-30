@@ -8,7 +8,7 @@ url: "https://media.defcon.org/DEF%20CON%2033/DEF%20CON%2033%20villages%20and%20
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: brief
 depth_note: "brief by design — talk slides and recording, companion paper not linked"
 source_list: awesome-automotive-security
@@ -21,6 +21,7 @@ related:
   - "context-aware-anomaly-detection-in-automotive-can-without-decoding"
   - "remote-attacks-on-automated-vehicles-sensors-experiments-on-camera-and-lidar"
   - "hacking-a-head-unit-with-malicious-png"
+  - "external-attack-surface"
 sources:
   - url: "https://media.defcon.org/DEF%20CON%2033/DEF%20CON%2033%20villages%20and%20creators/DEF%20CON%2033%20-%20Car%20Hacking%20Village%20-%20Yago%20Lizarribar%20-%20Passive%20and%20Active%20Attacks%20on%20TPMS%20Systems.pdf"
     retrieved: 2026-11-01

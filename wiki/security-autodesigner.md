@@ -8,7 +8,7 @@ url: "https://plaxidityx.com/security-engines/security-autodesigner/"
 status: active
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: 1e15fb0
@@ -17,6 +17,7 @@ related:
   - "autotara"
   - "automating-function-level-tara-for-automotive-full-lifecycle-security"
   - "illusion-and-dazzle-adversarial-optical-channel-exploits-against-lidars-for-automotive-applications"
+  - "tara-methodology"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

@@ -8,7 +8,7 @@ url: "https://media.ccc.de/v/36c3-11020-vehicle_immobilization_revisited"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: brief
 depth_note: "brief by design — talk recording and slides, no paper text linked"
 source_list: awesome-automotive-security
@@ -21,6 +21,7 @@ related:
   - "medc17-checksum-tool"
   - "fast-and-vulnerable-a-story-of-telematic-failures"
   - "secv-securing-connected-vehicles-with-hardware-trust-anchors"
+  - "rolling-code-failure-classes"
 sources:
   - url: "https://media.ccc.de/v/36c3-11020-vehicle_immobilization_revisited"
     retrieved: 2026-11-01

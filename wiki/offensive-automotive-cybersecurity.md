@@ -8,7 +8,7 @@ url: "https://books.google.com/books/about/Offensive_Automotive_Cybersecurity.ht
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: brief
 depth_note: "brief by design — book, no open primary text"
 source_list: awesome-automotive-security
@@ -28,6 +28,7 @@ related:
   - "automotive-cybersecurity-an-introduction-to-iso-sae-21434"
   - "automotive-cybersecurity-protecting-connected-and-autonomous-vehicles"
   - "the-car-hacker-s-handbook"
+  - "external-attack-surface"
 facets: [ethernet, firmware, sensors, attack, learning]
 ---
 

@@ -8,7 +8,7 @@ url: "https://zenodo.org/records/18716321"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: brief
 depth_note: "deepen candidate — full paper PDF linked, production EV compromise case study"
 source_list: awesome-automotive-security
@@ -26,6 +26,7 @@ related:
   - "a-survey-of-remote-automotive-attack-surfaces"
   - "fast-furious-and-insecure-passive-keyless-entry-and-start-systems-in-modern-supercars"
   - "cross-vehicle-generalisation-benchmark"
+  - "uds-seed-key"
 facets: [diagnostics, ethernet, ev-charging, authentication, defense, research]
 ---
 

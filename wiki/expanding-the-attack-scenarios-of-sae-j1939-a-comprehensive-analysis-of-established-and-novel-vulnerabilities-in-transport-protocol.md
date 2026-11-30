@@ -8,7 +8,7 @@ url: "https://zenodo.org/records/18715820"
 status: published
 last_checked: 2026-11-17
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,7 @@ related:
   - "perspective-shift-attacks-against-optical-perception-sensors-a-novel-attack-vector-on-lidar-and-camera"
   - "cybersecurity-for-commercial-vehicles"
   - "comprehensive-experimental-analyses-of-automotive-attack-surfaces"
+  - "j1939"
 sources:
   - url: "https://zenodo.org/records/18715820"
     retrieved: 2026-11-01

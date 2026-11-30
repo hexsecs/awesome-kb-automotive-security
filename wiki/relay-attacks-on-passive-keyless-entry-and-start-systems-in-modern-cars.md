@@ -8,7 +8,7 @@ url: "https://www.ndss-symposium.org/ndss2011/relay-attacks-on-passive-keyless-e
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,7 @@ related:
   - "rollback-a-new-time-agnostic-replay-attack-against-the-automotive-remote-keyless-entry-systems"
   - "hotwire-real-world-impersonation-and-discharge-attacks-on-electric-vehicle-charging-systems"
   - "my-other-car-is-your-car-compromising-the-tesla-model-x-keyless-entry-system"
+  - "key-fob-relay-attacks"
 sources:
   - url: "https://www.ndss-symposium.org/ndss2011/relay-attacks-on-passive-keyless-entry-and-start-systems-in-modern-cars/"
     retrieved: 2026-11-01

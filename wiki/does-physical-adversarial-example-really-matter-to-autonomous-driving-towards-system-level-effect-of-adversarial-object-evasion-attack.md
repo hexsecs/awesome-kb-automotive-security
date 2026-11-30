@@ -8,7 +8,7 @@ url: "https://arxiv.org/abs/2308.11894"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,7 @@ related:
   - "invisible-for-both-camera-and-lidar-security-of-multi-sensor-fusion-based-perception-in-autonomous-driving"
   - "drift-with-devil-security-of-multi-sensor-fusion-based-localization-in-high-level-autonomous-driving-under-gps-spoofing"
   - "on-the-realism-of-lidar-spoofing-attacks-against-autonomous-driving-vehicle-at-high-speed-and-long-distance"
+  - "physical-channel-sensor-attacks"
 sources:
   - url: "https://arxiv.org/abs/2308.11894"
     retrieved: 2026-11-01

@@ -8,7 +8,7 @@ url: "https://bitbucket.org/brooke-lampe/can-train-and-test/src/master/"
 status: published
 last_checked: 2026-11-17
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,7 @@ related:
   - "beneath-the-bonnet-a-breakdown-of-diagnostic-security"
   - "cards"
   - "current-affairs-a-security-measurement-study-of-ccs-ev-charging-deployments"
+  - "in-vehicle-intrusion-detection"
 sources:
   - url: "https://bitbucket.org/brooke-lampe/can-train-and-test/src/master/"
     retrieved: 2026-11-01

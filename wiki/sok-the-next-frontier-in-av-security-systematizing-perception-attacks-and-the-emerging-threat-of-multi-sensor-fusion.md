@@ -8,7 +8,7 @@ url: "https://arxiv.org/abs/2604.20621"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,7 @@ related:
   - "drift-with-devil-security-of-multi-sensor-fusion-based-localization-in-high-level-autonomous-driving-under-gps-spoofing"
   - "the-heat-is-on-understanding-and-mitigating-vulnerabilities-of-thermal-image-perception-in-autonomous-systems"
   - "potential-cyberattacks-on-automated-vehicles"
+  - "physical-channel-sensor-attacks"
 sources:
   - url: "https://arxiv.org/abs/2604.20621"
     retrieved: 2026-11-01

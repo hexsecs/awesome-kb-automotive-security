@@ -8,7 +8,7 @@ url: "https://copperhilltech.com/a-comprehensible-guide-to-controller-area-netwo
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: brief
 depth_note: "brief by design — book, no open primary text"
 source_list: awesome-automotive-security
@@ -21,6 +21,7 @@ related:
   - "exposing-new-vulnerabilities-of-error-handling-mechanism-in-can"
   - "silently-disabling-ecus-and-enabling-blind-attacks-on-the-can-bus"
   - "potential-cyberattacks-on-automated-vehicles"
+  - "can-injection"
 sources:
   - url: "https://copperhilltech.com/a-comprehensible-guide-to-controller-area-network/"
     retrieved: 2026-11-01

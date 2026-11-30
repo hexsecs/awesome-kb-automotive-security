@@ -8,7 +8,7 @@ url: "https://citation.thinkst.com/talk/83581"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: brief
 depth_note: "brief by design — recorded talk and transcript, no separate paper"
 source_list: awesome-automotive-security
@@ -21,6 +21,7 @@ related:
   - "security-and-privacy-vulnerabilities-of-in-car-wireless-networks-a-tire-pressure-monitoring-system-case-study"
   - "low-energy-to-high-energy-hacking-nearby-ev-chargers-over-bluetooth"
   - "back-in-the-driver-s-seat-recovering-critical-data-from-tesla-autopilot-using-voltage-glitching"
+  - "secure-firmware-updates"
 sources:
   - url: "https://citation.thinkst.com/talk/83581"
     retrieved: 2026-11-01

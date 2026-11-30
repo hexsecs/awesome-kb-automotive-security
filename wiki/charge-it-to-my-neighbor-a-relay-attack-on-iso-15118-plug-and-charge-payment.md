@@ -8,7 +8,7 @@ url: "https://www.usenix.org/conference/vehiclesec26/presentation/low"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -26,6 +26,8 @@ related:
   - "viden-attacker-identification-on-in-vehicle-networks"
   - "plug-n-pwned-comprehensive-vulnerability-analysis-of-obd-ii-dongles"
   - "reversing-a-brake-ecu-firmware-update"
+  - "charging-trust-chain"
+  - "ocpp-charging-attacks"
 facets: [ev-charging, authentication, attack, research, standards]
 ---
 

@@ -8,7 +8,7 @@ url: "https://media.defcon.org/DEF%20CON%2026/DEF%20CON%2026%20villages/DEF%20CO
 status: published
 last_checked: 2026-11-17
 created: 2026-11-13
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: 6a8b17c
@@ -20,6 +20,8 @@ related:
   - "car-hacking-village"
   - "blind-trailer-shouting"
   - "smart-bus-smart-hacking-from-free-wifi-to-total-control"
+  - "external-attack-surface"
+  - "ivi-runtime-privilege"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-13

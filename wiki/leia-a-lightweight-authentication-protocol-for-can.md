@@ -8,7 +8,7 @@ url: "https://pure-oai.bham.ac.uk/ws/portalfiles/portal/29342174/leia.pdf"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -23,6 +23,8 @@ sources:
 related:
   - "vulcan-efficient-component-authentication-and-software-isolation-for-automotive-control-networks"
   - "beneath-the-bonnet-a-breakdown-of-diagnostic-security"
+  - "can-injection"
+  - "can-message-authentication"
 facets: [can, ivi, authentication, research]
 ---
 

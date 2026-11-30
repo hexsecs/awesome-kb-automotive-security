@@ -8,7 +8,7 @@ url: "https://github.com/iDoka/awesome-automotive-can-id"
 status: active
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: brief
 depth_note: "brief by design — community CAN ID reference index"
 source_list: awesome-automotive-security
@@ -26,6 +26,7 @@ related:
   - "awesome-ev-charging"
   - "awesome-vehicle-security"
   - "vatican-vetted-authenticated-can-bus"
+  - "can-injection"
 facets: [can, diagnostics, firmware, ids, learning]
 ---
 

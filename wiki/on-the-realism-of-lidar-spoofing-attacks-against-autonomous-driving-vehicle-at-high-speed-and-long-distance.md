@@ -8,7 +8,7 @@ url: "https://www.ndss-symposium.org/ndss-paper/on-the-realism-of-lidar-spoofing
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-29
+updated: 2026-11-30
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -20,6 +20,7 @@ related:
   - "too-good-to-be-safe-tricking-lane-detection-in-autonomous-driving-with-crafted-perturbations"
   - "does-physical-adversarial-example-really-matter-to-autonomous-driving-towards-system-level-effect-of-adversarial-object-evasion-attack"
   - "perspective-shift-attacks-against-optical-perception-sensors-a-novel-attack-vector-on-lidar-and-camera"
+  - "physical-channel-sensor-attacks"
 sources:
   - url: "https://www.ndss-symposium.org/ndss-paper/on-the-realism-of-lidar-spoofing-attacks-against-autonomous-driving-vehicle-at-high-speed-and-long-distance/"
     retrieved: 2026-11-01
