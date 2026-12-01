@@ -25,6 +25,7 @@ Browse by facet: [Tools & libraries](index-facet-tools.md) (32 here), [CAN](inde
 - [canTot](cantot.md) — Metasploit-style CAN bus exploitation framework built on sploitkit, packaging published vehicle-specific CAN attacks as selectable modules.
 - [CaringCaribou](caringcaribou.md) — Python automotive security exploration tool designed as the nmap of CAN bus with fuzzing, ECU discovery, and attack modules.
 - [Carpunk](carpunk.md) — CAN injection toolkit and successor to CANghost, automating interface setup, sniffing, replay, and injection attacks.
+- [Flipper CAN Bus App](flipper-can-bus-app.md) — Flipper Zero application for sniffing and injecting CAN traffic through the Electronic Cats MCP2515 add-on, with session logging and saved packet replay.
 - [ICSim](icsim.md) — Instrument Cluster Simulator for safe CAN bus security testing with virtual dashboard controls.
 - [Kayak](kayak.md) — Java-based CAN bus analysis tool with bus monitoring and DBC/KCD file loading support.
 - [Lindwurm](lindwurm.md) — Open-source CAN bus tracing and fuzzing tool designed for penetration testing with Burp Suite-inspired workflow.
