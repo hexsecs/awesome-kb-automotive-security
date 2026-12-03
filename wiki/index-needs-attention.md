@@ -21,9 +21,10 @@ Generated from page frontmatter by tools/ingest.py. A page may appear in more th
 - [automotive](automotive.md)
 - [iso15118](iso15118.md)
 
-## Graph orphans (1)
+## Graph orphans (2)
 
 - [Flipper CAN Bus App](flipper-can-bus-app.md)
+- [From Entry Point to Impact: A Survey of In-Vehicle Cybersecurity Threats, Mitigations, and Open Research Directions](from-entry-point-to-impact-a-survey-of-in-vehicle-cybersecurity-threats-mitigations-and-open-research-directions.md)
 
 ## Deepen candidates (3)
 
