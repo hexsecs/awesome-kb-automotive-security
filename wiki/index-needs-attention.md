@@ -2,7 +2,7 @@
 
 Generated from page frontmatter by tools/ingest.py. A page may appear in more than one queue. 'Brief by design' entries are triaged pointers needing no action. Do not edit by hand.
 
-## Unverified resources (16)
+## Unverified resources (17)
 
 - [AI CAN Bus Reverse Engineering](ai-can-bus-reverse-engineering.md)
 - [Automotive Security Research Group (ASRG)](automotive-security-research-group-asrg.md)
@@ -14,6 +14,7 @@ Generated from page frontmatter by tools/ingest.py. A page may appear in more th
 - [Flipper CAN Bus App](flipper-can-bus-app.md)
 - [Ford 6000CD unlock research](ford-6000cd-unlock-research.md)
 - [Hacking a head unit with malicious PNG](hacking-a-head-unit-with-malicious-png.md)
+- [Hypervisor? IDS? A silent Head Unit takeover with physical impact on modern EVs](hypervisor-ids-a-silent-head-unit-takeover-with-physical-impact-on-modern-evs.md)
 - [Making the Magic Leap past NVIDIA's secure bootchain and breaking some Tesla Autopilots along the way](making-the-magic-leap-past-nvidia-s-secure-bootchain-and-breaking-some-tesla-autopilots-along-the-way.md)
 - [Smart Bus Smart Hacking: From Free WiFi to Total Control](smart-bus-smart-hacking-from-free-wifi-to-total-control.md)
 - [The hack, the crash and two smoking barrels. (And all the times I (almost) killed an engineer.)](the-hack-the-crash-and-two-smoking-barrels-and-all-the-times-i-almost-killed-an-engineer.md)
@@ -21,10 +22,11 @@ Generated from page frontmatter by tools/ingest.py. A page may appear in more th
 - [automotive](automotive.md)
 - [iso15118](iso15118.md)
 
-## Graph orphans (2)
+## Graph orphans (3)
 
 - [Flipper CAN Bus App](flipper-can-bus-app.md)
 - [From Entry Point to Impact: A Survey of In-Vehicle Cybersecurity Threats, Mitigations, and Open Research Directions](from-entry-point-to-impact-a-survey-of-in-vehicle-cybersecurity-threats-mitigations-and-open-research-directions.md)
+- [Hypervisor? IDS? A silent Head Unit takeover with physical impact on modern EVs](hypervisor-ids-a-silent-head-unit-takeover-with-physical-impact-on-modern-evs.md)
 
 ## Deepen candidates (3)
 
