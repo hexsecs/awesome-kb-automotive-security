@@ -8,7 +8,7 @@ url: "https://www.usenix.org/conference/usenixsecurity18/presentation/zeng"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-30
+updated: 2026-12-07
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -25,6 +25,7 @@ related:
   - "sok-kicking-can-down-the-road-systematizing-can-security-knowledge"
   - "gen5fw"
   - "physical-channel-sensor-attacks"
+  - "from-transients-to-flips-hardware-level-bit-manipulation-of-in-vehicle-serial-communication"
 facets: [sensors, attack, research]
 ---
 

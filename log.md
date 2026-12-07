@@ -1048,3 +1048,17 @@ pages / 30 existing concepts, 25 candidates, 0 filed, 25 declined:
 - socketcan (8), usb (9) — tool/library facets.
 - autonomous driving (7) — below the ~8 bar; sensor-attack material
   already owned by physical-channel-sensor-attacks / misbehavior-detection.
+
+## [2026-12-07] scan | Weekly concept scan: link pass + no new candidates
+
+Link pass (`tools/link_mine.py --fill-only --reciprocate`): 274 entity pages, mined sets avg 6.85 related/page, 0 pages with none; changed 24 pages (4 previously unlinked, 20 reciprocal adds). Ingest x2 idempotent (0/0/0).
+
+Concept scan (`tools/concept_scan.py --min-pages 5 --top 25`): 280 entity pages / 30 existing concepts, 25 candidates, 0 filed, 25 declined:
+- uds (29), can bus (24), dbc (13), lin (8), some (9), v2x (10), ccs (12), ids (10), intrusion detection (8) — owned by existing concepts (diagnostic-service-abuse, uds-seed-key, can-injection, dbc-semantic-layer, lin-bus, someip, v2x-credential-management, charging-trust-chain, in-vehicle-intrusion-detection).
+- iso (28), sae (10) — standards-org tokens.
+- car hacking (15), con car hacking (12), def con car (12), con (14), def (14), black hat (10), ndss (8), vehiclesec (8) — venue tokens.
+- usa (9) — geographic token.
+- obd-ii (8) — declined 2026-11-23; revisit trigger (a diagnostic-port trust model distinct from the entry classes) not met.
+- socketcan (8), usb (9) — tool/library facets.
+- in-vehicle (8) — corpus-generic token.
+- autonomous driving (7) — below the ~8 bar; sensor-attack material already owned by physical-channel-sensor-attacks / misbehavior-detection.

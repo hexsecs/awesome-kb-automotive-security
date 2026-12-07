@@ -8,7 +8,7 @@ url: "https://i.blackhat.com/EU-24/Presentations/EU-24-Parnishchev-OverTheAirVW.
 status: published
 last_checked: 2026-11-17
 created: 2026-11-07
-updated: 2026-11-30
+updated: 2026-12-07
 depth: full
 source_list: awesome-automotive-security
 source_commit: 6ab6e98
@@ -23,6 +23,7 @@ related:
   - "external-attack-surface"
   - "ivi-runtime-privilege"
   - "ivi-update-trust"
+  - "hypervisor-ids-a-silent-head-unit-takeover-with-physical-impact-on-modern-evs"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-07

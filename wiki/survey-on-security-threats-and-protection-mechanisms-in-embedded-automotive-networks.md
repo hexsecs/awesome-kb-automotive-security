@@ -8,7 +8,7 @@ url: "https://ieeexplore.ieee.org/document/6615528/"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-30
+updated: 2026-12-07
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -21,6 +21,7 @@ related:
   - "canvas-fast-and-inexpensive-automotive-network-mapping"
   - "automotive-cyber-security"
   - "can-availability"
+  - "from-entry-point-to-impact-a-survey-of-in-vehicle-cybersecurity-threats-mitigations-and-open-research-directions"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

@@ -8,11 +8,18 @@ url: "https://pcacybersecurity.com/resources/advisory/vulnerabilities-in-vw-id4-
 status: "unknown"
 last_checked: "2026-12-04"
 created: "2026-12-04"
-updated: "2026-12-04"
+updated: 2026-12-07
 depth: "stub"
 source_list: "awesome-automotive-security"
 source_commit: "b329fe7"
 list_summary: "Motspan and Benotsmane, Nullcon 2026. Chains the PerfektBlue Bluetooth flaws through a virtual-machine escape to root on the QNX host of a Volkswagen ID.4 infotainment unit, with cabin eavesdropping and body control as the demonstrated impact."
+related:
+  - "over-the-air-compromise-of-modern-volkswagen-group-vehicles"
+  - "idrive7-8-ssh-root"
+  - "a-comprehensive-guide-to-can-ids-data-and-introduction-of-the-road-dataset"
+  - "byd-dolphin-hacking"
+  - "cannelloni"
+  - "from-entry-point-to-impact-a-survey-of-in-vehicle-cybersecurity-threats-mitigations-and-open-research-directions"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: "2026-12-04"

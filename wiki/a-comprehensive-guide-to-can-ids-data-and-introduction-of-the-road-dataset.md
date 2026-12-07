@@ -8,7 +8,7 @@ url: "https://arxiv.org/abs/2012.14600"
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-30
+updated: 2026-12-07
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -21,6 +21,7 @@ related:
   - "plug-n-pwned-comprehensive-vulnerability-analysis-of-obd-ii-dongles"
   - "all-your-gps-are-belong-to-us-towards-stealthy-manipulation-of-road-navigation-systems"
   - "in-vehicle-intrusion-detection"
+  - "hypervisor-ids-a-silent-head-unit-takeover-with-physical-impact-on-modern-evs"
 sources:
   - url: "https://arxiv.org/abs/2012.14600"
     retrieved: 2026-11-01

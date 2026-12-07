@@ -8,7 +8,7 @@ url: "https://github.com/schutzwerk/CANalyzat0r"
 status: active
 last_checked: 2026-10-31
 created: 2026-10-31
-updated: 2026-11-30
+updated: 2026-12-07
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -22,6 +22,7 @@ related:
   - "candevstudio"
   - "can-injection"
   - "diagnostic-fuzzing"
+  - "flipper-can-bus-app"
 license: GPL-3.0
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"

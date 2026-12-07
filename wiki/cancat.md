@@ -8,7 +8,7 @@ url: "https://github.com/atlas0fd00m/CanCat"
 status: active
 last_checked: 2026-10-31
 created: 2026-10-31
-updated: 2026-11-30
+updated: 2026-12-07
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -21,6 +21,7 @@ related:
   - "canalyzat0r"
   - "pretty-j1939"
   - "uds-seed-key"
+  - "flipper-can-bus-app"
 license: BSD-2-Clause
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
