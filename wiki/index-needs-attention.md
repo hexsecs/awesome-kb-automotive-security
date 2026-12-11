@@ -2,7 +2,7 @@
 
 Generated from page frontmatter by tools/ingest.py. A page may appear in more than one queue. 'Brief by design' entries are triaged pointers needing no action. Do not edit by hand.
 
-## Unverified resources (17)
+## Unverified resources (19)
 
 - [AI CAN Bus Reverse Engineering](ai-can-bus-reverse-engineering.md)
 - [Automotive Security Research Group (ASRG)](automotive-security-research-group-asrg.md)
@@ -16,15 +16,19 @@ Generated from page frontmatter by tools/ingest.py. A page may appear in more th
 - [Hacking a head unit with malicious PNG](hacking-a-head-unit-with-malicious-png.md)
 - [Hypervisor? IDS? A silent Head Unit takeover with physical impact on modern EVs](hypervisor-ids-a-silent-head-unit-takeover-with-physical-impact-on-modern-evs.md)
 - [Making the Magic Leap past NVIDIA's secure bootchain and breaking some Tesla Autopilots along the way](making-the-magic-leap-past-nvidia-s-secure-bootchain-and-breaking-some-tesla-autopilots-along-the-way.md)
+- [Pwn2Own Tokyo 2026 – Alpine iLX-F511](pwn2own-tokyo-2026-alpine-ilx-f511.md)
+- [Pwn2Own Tokyo 2026 – Grizzl-E Smart 40A](pwn2own-tokyo-2026-grizzl-e-smart-40a.md)
 - [Smart Bus Smart Hacking: From Free WiFi to Total Control](smart-bus-smart-hacking-from-free-wifi-to-total-control.md)
 - [The hack, the crash and two smoking barrels. (And all the times I (almost) killed an engineer.)](the-hack-the-crash-and-two-smoking-barrels-and-all-the-times-i-almost-killed-an-engineer.md)
 - [WebUSB CAN](webusb-can.md)
 - [automotive](automotive.md)
 - [iso15118](iso15118.md)
 
-## Graph orphans (0)
+## Graph orphans (3)
 
-_None._
+- [Head Unit at Risk: Cross-Domain Attacks via In-Vehicle Infotainment Systems](head-unit-at-risk-cross-domain-attacks-via-in-vehicle-infotainment-systems.md)
+- [Pwn2Own Tokyo 2026 – Alpine iLX-F511](pwn2own-tokyo-2026-alpine-ilx-f511.md)
+- [Pwn2Own Tokyo 2026 – Grizzl-E Smart 40A](pwn2own-tokyo-2026-grizzl-e-smart-40a.md)
 
 ## Deepen candidates (3)
 
