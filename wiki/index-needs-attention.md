@@ -2,7 +2,7 @@
 
 Generated from page frontmatter by tools/ingest.py. A page may appear in more than one queue. 'Brief by design' entries are triaged pointers needing no action. Do not edit by hand.
 
-## Unverified resources (19)
+## Unverified resources (20)
 
 - [AI CAN Bus Reverse Engineering](ai-can-bus-reverse-engineering.md)
 - [Automotive Security Research Group (ASRG)](automotive-security-research-group-asrg.md)
@@ -15,6 +15,7 @@ Generated from page frontmatter by tools/ingest.py. A page may appear in more th
 - [Ford 6000CD unlock research](ford-6000cd-unlock-research.md)
 - [Hacking a head unit with malicious PNG](hacking-a-head-unit-with-malicious-png.md)
 - [Hypervisor? IDS? A silent Head Unit takeover with physical impact on modern EVs](hypervisor-ids-a-silent-head-unit-takeover-with-physical-impact-on-modern-evs.md)
+- [Iocharger: Pre-Auth Bluetooth to Internal Network](iocharger-pre-auth-bluetooth-to-internal-network.md)
 - [Making the Magic Leap past NVIDIA's secure bootchain and breaking some Tesla Autopilots along the way](making-the-magic-leap-past-nvidia-s-secure-bootchain-and-breaking-some-tesla-autopilots-along-the-way.md)
 - [Pwn2Own Tokyo 2026 – Alpine iLX-F511](pwn2own-tokyo-2026-alpine-ilx-f511.md)
 - [Pwn2Own Tokyo 2026 – Grizzl-E Smart 40A](pwn2own-tokyo-2026-grizzl-e-smart-40a.md)
@@ -24,9 +25,10 @@ Generated from page frontmatter by tools/ingest.py. A page may appear in more th
 - [automotive](automotive.md)
 - [iso15118](iso15118.md)
 
-## Graph orphans (3)
+## Graph orphans (4)
 
 - [Head Unit at Risk: Cross-Domain Attacks via In-Vehicle Infotainment Systems](head-unit-at-risk-cross-domain-attacks-via-in-vehicle-infotainment-systems.md)
+- [Iocharger: Pre-Auth Bluetooth to Internal Network](iocharger-pre-auth-bluetooth-to-internal-network.md)
 - [Pwn2Own Tokyo 2026 – Alpine iLX-F511](pwn2own-tokyo-2026-alpine-ilx-f511.md)
 - [Pwn2Own Tokyo 2026 – Grizzl-E Smart 40A](pwn2own-tokyo-2026-grizzl-e-smart-40a.md)
 
