@@ -8,7 +8,7 @@ url: "https://pcacybersecurity.com/resources/advisory/vulnerabilities-in-vw-id4-
 status: "unknown"
 last_checked: "2026-12-04"
 created: "2026-12-04"
-updated: 2026-12-07
+updated: 2026-12-14
 depth: "stub"
 source_list: "awesome-automotive-security"
 source_commit: "b329fe7"
@@ -20,6 +20,9 @@ related:
   - "byd-dolphin-hacking"
   - "cannelloni"
   - "from-entry-point-to-impact-a-survey-of-in-vehicle-cybersecurity-threats-mitigations-and-open-research-directions"
+  - "pwn2own-tokyo-2026-alpine-ilx-f511"
+  - "head-unit-at-risk-cross-domain-attacks-via-in-vehicle-infotainment-systems"
+  - "iocharger-pre-auth-bluetooth-to-internal-network"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: "2026-12-04"

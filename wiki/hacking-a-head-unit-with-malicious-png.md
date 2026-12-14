@@ -8,7 +8,7 @@ url: "https://media.defcon.org/DEF%20CON%2033/DEF%20CON%2033%20villages%20and%20
 status: "unknown"
 last_checked: "2026-11-25"
 created: "2026-11-25"
-updated: 2026-11-29
+updated: 2026-12-14
 depth: "stub"
 source_list: "awesome-automotive-security"
 source_commit: "645fa8f"
@@ -20,6 +20,7 @@ related:
   - "modern-odometer-manipulation"
   - "one-modem-to-brick-them-all-exploiting-vulnerabilities-in-the-ev-charging-communication"
   - "passive-and-active-attacks-on-tpms-systems"
+  - "head-unit-at-risk-cross-domain-attacks-via-in-vehicle-infotainment-systems"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: "2026-11-25"

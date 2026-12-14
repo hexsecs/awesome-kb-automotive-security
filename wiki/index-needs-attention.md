@@ -25,12 +25,9 @@ Generated from page frontmatter by tools/ingest.py. A page may appear in more th
 - [automotive](automotive.md)
 - [iso15118](iso15118.md)
 
-## Graph orphans (4)
+## Graph orphans (0)
 
-- [Head Unit at Risk: Cross-Domain Attacks via In-Vehicle Infotainment Systems](head-unit-at-risk-cross-domain-attacks-via-in-vehicle-infotainment-systems.md)
-- [Iocharger: Pre-Auth Bluetooth to Internal Network](iocharger-pre-auth-bluetooth-to-internal-network.md)
-- [Pwn2Own Tokyo 2026 – Alpine iLX-F511](pwn2own-tokyo-2026-alpine-ilx-f511.md)
-- [Pwn2Own Tokyo 2026 – Grizzl-E Smart 40A](pwn2own-tokyo-2026-grizzl-e-smart-40a.md)
+_None._
 
 ## Deepen candidates (3)
 

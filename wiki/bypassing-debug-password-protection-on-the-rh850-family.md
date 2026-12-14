@@ -8,7 +8,7 @@ url: "https://blog.quarkslab.com/bypassing-debug-password-protection-on-the-rh85
 status: published
 last_checked: 2026-11-17
 created: 2026-11-15
-updated: 2026-11-30
+updated: 2026-12-14
 depth: full
 source_list: awesome-automotive-security
 source_commit: a570090
@@ -18,6 +18,7 @@ related:
   - "back-in-the-driver-s-seat-recovering-critical-data-from-tesla-autopilot-using-voltage-glitching"
   - "ford-6000cd-unlock-research"
   - "firmware-acquisition"
+  - "iocharger-pre-auth-bluetooth-to-internal-network"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-15

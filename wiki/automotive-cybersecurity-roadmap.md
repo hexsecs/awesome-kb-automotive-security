@@ -8,7 +8,7 @@ url: "https://github.com/AutoSecurityy/Automotive-Cybersecurity-Roadmap"
 status: maintenance
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-30
+updated: 2026-12-14
 depth: brief
 depth_note: "brief by design — learning roadmap and resource links"
 source_list: awesome-automotive-security
@@ -27,6 +27,7 @@ related:
   - "chimaera"
   - "q50-reverse-engineering"
   - "tara-methodology"
+  - "pwn2own-tokyo-2026-grizzl-e-smart-40a"
 facets: [can, diagnostics, iso-tp, lin, ethernet, firmware, simulation, tara, tools, learning, standards]
 ---
 

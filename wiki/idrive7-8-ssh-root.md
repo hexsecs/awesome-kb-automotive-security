@@ -8,7 +8,7 @@ url: "https://github.com/cauliflowermossgrape/idrive7-8-ssh-root"
 status: active
 last_checked: 2026-11-17
 created: 2026-11-08
-updated: 2026-12-07
+updated: 2026-12-14
 depth: full
 source_list: awesome-automotive-security
 source_commit: 825c8e5
@@ -22,6 +22,8 @@ related:
   - "chimaera"
   - "ivi-runtime-privilege"
   - "hypervisor-ids-a-silent-head-unit-takeover-with-physical-impact-on-modern-evs"
+  - "head-unit-at-risk-cross-domain-attacks-via-in-vehicle-infotainment-systems"
+  - "pwn2own-tokyo-2026-alpine-ilx-f511"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-08

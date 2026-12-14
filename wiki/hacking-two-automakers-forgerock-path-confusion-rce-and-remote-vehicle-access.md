@@ -8,7 +8,7 @@ url: "https://samcurry.net/forgerock"
 status: "published"
 last_checked: "2026-11-21"
 created: "2026-11-21"
-updated: 2026-11-29
+updated: 2026-12-14
 depth: "stub"
 source_list: "awesome-automotive-security"
 source_commit: "1b452a8"
@@ -17,6 +17,7 @@ related:
   - "remote-exploitation-of-an-unaltered-passenger-vehicle"
   - "webusb-can"
   - "cannelloni"
+  - "pwn2own-tokyo-2026-alpine-ilx-f511"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: "2026-11-21"

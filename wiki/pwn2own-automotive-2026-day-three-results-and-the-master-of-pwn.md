@@ -8,7 +8,7 @@ url: "https://www.zerodayinitiative.com/blog/2026/1/23/pwn2own-automotive-2026-d
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-30
+updated: 2026-12-14
 depth: brief
 depth_note: "brief by design — contest results blog, no technical exploit writeups"
 source_list: awesome-automotive-security
@@ -27,6 +27,8 @@ related:
   - "wir-wissen-wo-dein-auto-steht"
   - "flipper-arf"
   - "external-attack-surface"
+  - "pwn2own-tokyo-2026-alpine-ilx-f511"
+  - "pwn2own-tokyo-2026-grizzl-e-smart-40a"
 facets: [ev-charging, ivi, attack, research]
 ---
 

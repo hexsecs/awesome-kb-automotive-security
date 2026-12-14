@@ -8,7 +8,7 @@ url: "https://www.ndss-symposium.org/ndss-paper/automated-cross-platform-reverse
 status: published
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-30
+updated: 2026-12-14
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -22,6 +22,7 @@ related:
   - "ai-can-bus-reverse-engineering"
   - "can-injection"
   - "lin-bus"
+  - "head-unit-at-risk-cross-domain-attacks-via-in-vehicle-infotainment-systems"
 sources:
   - url: "https://www.ndss-symposium.org/ndss-paper/automated-cross-platform-reverse-engineering-of-can-bus-commands-from-mobile-apps/"
     retrieved: 2026-11-01
