@@ -1,6 +1,6 @@
 # Automotive Security (Awesome KB)
 
-Knowledge base for automotive security, ingested from the curated awesome list hexsecs/awesome-automotive-security.
+Knowledge base for automotive security, ingested from the curated awesome list hexsecs/awesome-automotive-security, which is maintained and updated daily.
 Generated from page frontmatter by tools/ingest.py; do not edit by hand.
 
 ## Start here
