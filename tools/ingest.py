@@ -82,8 +82,7 @@ SOURCE_ID = "awesome-automotive-security"
 SOURCE_URL = "https://github.com/hexsecs/awesome-automotive-security"
 KB_TITLE = "Automotive Security (Awesome KB)"
 KB_DESC = ("Knowledge base for automotive security, ingested from the curated "
-           "awesome list hexsecs/awesome-automotive-security, which is "
-           "maintained and updated daily.")
+           "awesome list hexsecs/awesome-automotive-security.")
 
 
 def mint_uid() -> str:
