@@ -2,7 +2,7 @@
 
 Generated from page frontmatter by tools/ingest.py. A page may appear in more than one queue. 'Brief by design' entries are triaged pointers needing no action. Do not edit by hand.
 
-## Unverified resources (21)
+## Unverified resources (22)
 
 - [AI CAN Bus Reverse Engineering](ai-can-bus-reverse-engineering.md)
 - [Automotive Security Research Group (ASRG)](automotive-security-research-group-asrg.md)
@@ -13,6 +13,7 @@ Generated from page frontmatter by tools/ingest.py. A page may appear in more th
 - [Context Aware Anomaly Detection in Automotive CAN Without Decoding](context-aware-anomaly-detection-in-automotive-can-without-decoding.md)
 - [Flipper CAN Bus App](flipper-can-bus-app.md)
 - [Ford 6000CD unlock research](ford-6000cd-unlock-research.md)
+- [GariMoto](garimoto.md)
 - [Hacking a head unit with malicious PNG](hacking-a-head-unit-with-malicious-png.md)
 - [Hypervisor? IDS? A silent Head Unit takeover with physical impact on modern EVs](hypervisor-ids-a-silent-head-unit-takeover-with-physical-impact-on-modern-evs.md)
 - [Iocharger: Pre-Auth Bluetooth to Internal Network](iocharger-pre-auth-bluetooth-to-internal-network.md)
@@ -26,8 +27,9 @@ Generated from page frontmatter by tools/ingest.py. A page may appear in more th
 - [automotive](automotive.md)
 - [iso15118](iso15118.md)
 
-## Graph orphans (1)
+## Graph orphans (2)
 
+- [GariMoto](garimoto.md)
 - [SimEmu](simemu.md)
 
 ## Deepen candidates (3)

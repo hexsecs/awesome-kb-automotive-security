@@ -7,6 +7,7 @@ Browse by facet: [Tools & libraries](index-facet-tools.md) (11 here), [CAN](inde
 - [CANHack](canhack.md) — Ken Tindell's proof-of-concept toolkit of low-level CAN protocol attacks such as Janus frames, bit-banged from a Raspberry Pi Pico on the CANPico board…
 - [Car Toolkit](car-toolkit.md) — Python-based toolkit for automotive penetration testing with CAN suite, CARAL, and virtual test bench setup.
 - [DongleScope](donglescope.md) — Automated tool for detecting vulnerabilities in wireless OBD-II dongles based on USENIX Security 2020 research.
+- [GariMoto](garimoto.md) — ECU penetration testing framework for UDS and DoIP over CAN that anchors findings to recorded bus traffic in a hash-chained audit log and reports them…
 - [NullSec CarFuzz](nullsec-carfuzz.md) — Rust fuzzer for CAN, UDS, OBD-II, and DoIP with grammar-aware test generation and coverage tracking.
 - [PiCCANTE](piccante.md) — Dirt-cheap CAN bus exploration tool built on Raspberry Pi Pico as an open-source hardware/software solution.
 - [pwnobd](pwnobd.md) — Offensive cybersecurity toolkit for vulnerability analysis of OBD-II devices presented at Black Hat Europe 2024.
