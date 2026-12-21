@@ -27,10 +27,9 @@ Generated from page frontmatter by tools/ingest.py. A page may appear in more th
 - [automotive](automotive.md)
 - [iso15118](iso15118.md)
 
-## Graph orphans (2)
+## Graph orphans (0)
 
-- [GariMoto](garimoto.md)
-- [SimEmu](simemu.md)
+_None._
 
 ## Deepen candidates (3)
 

@@ -8,7 +8,7 @@ url: "https://github.com/bad-antics/nullsec-carfuzz"
 status: maintenance
 last_checked: 2026-11-01
 created: 2026-10-31
-updated: 2026-11-30
+updated: 2026-12-21
 depth: full
 source_list: awesome-automotive-security
 source_commit: b7b92a7
@@ -23,6 +23,7 @@ related:
   - "diagnostic-fuzzing"
   - "doip"
   - "uds-seed-key"
+  - "garimoto"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-10-31

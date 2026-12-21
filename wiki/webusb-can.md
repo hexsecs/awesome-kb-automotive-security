@@ -8,7 +8,7 @@ url: "https://github.com/roaldnefs/webusb-can"
 status: "unknown"
 last_checked: "2026-11-23"
 created: "2026-11-23"
-updated: 2026-11-23
+updated: 2026-12-21
 depth: "stub"
 source_list: "awesome-automotive-security"
 source_commit: "2f40b43"
@@ -20,6 +20,7 @@ related:
   - "udsim"
   - "busmaster"
   - "hacking-two-automakers-forgerock-path-confusion-rce-and-remote-vehicle-access"
+  - "simemu"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: "2026-11-23"

@@ -8,7 +8,7 @@ url: "https://github.com/Xaloqi/Zephyr-Reference-ECU"
 status: active
 last_checked: 2026-11-17
 created: 2026-11-05
-updated: 2026-11-30
+updated: 2026-12-21
 depth: full
 source_list: awesome-automotive-security
 source_commit: 082afab
@@ -21,6 +21,7 @@ related:
   - "ecubus-pro"
   - "uptane-securing-software-updates-for-automobiles"
   - "doip"
+  - "garimoto"
 sources:
   - url: "https://github.com/hexsecs/awesome-automotive-security"
     retrieved: 2026-11-05
