@@ -1074,3 +1074,15 @@ Concept scan (`tools/concept_scan.py --min-pages 5 --top 25`): 284 entity pages 
 - usa (9) — geographic token; in-vehicle (9), some (9) — corpus-generic / fragment tokens (SOME/IP owned by someip).
 - obd-ii (8) — declined 2026-11-23; revisit trigger (a diagnostic-port trust model distinct from the entry classes) not met.
 - socketcan (8), usb (9) — tool/library facets.
+
+## [2026-12-21] scan | Weekly concept scan: link pass + no new candidates
+
+Link pass (`tools/link_mine.py --fill-only --reciprocate`): 280 entity pages, mined sets avg 6.94 related/page, 0 pages with none; changed 14 pages (2 previously unlinked, 12 reciprocal adds). Ingest x2 idempotent (0/0/0).
+
+Concept scan (`tools/concept_scan.py --min-pages 5 --top 25`): 286 entity pages / 30 existing concepts, 25 candidates, 0 filed, 25 declined:
+- uds (30), can bus (24), ccs (13), dbc (13), ids (10), v2x (10), intrusion detection (8), lin (8), ocpp (8) — owned by existing concepts (diagnostic-service-abuse, uds-seed-key, can-injection, charging-trust-chain, dbc-semantic-layer, in-vehicle-intrusion-detection, v2x-credential-management, lin-bus, ocpp-charging-attacks).
+- iso (28), sae (10) — standards-org tokens.
+- car hacking (15), con (14), def (14), con car hacking (12), def con car (12), black hat (10), ndss (8), vehiclesec (8) — venue tokens.
+- usa (9) — geographic token; in-vehicle (9), some (9) — corpus-generic / fragment tokens (SOME/IP owned by someip).
+- obd-ii (8) — declined 2026-11-23; revisit trigger (a diagnostic-port trust model distinct from the entry classes) not met.
+- socketcan (8), usb (9) — tool/library facets.
