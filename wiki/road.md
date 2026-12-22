@@ -1,17 +1,17 @@
 ---
-uid: 01a19d3c-afcd-7453-9cd8-09c4a286f844
+uid: "01a19d3c-afcd-7453-9cd8-09c4a286f844"
 title: "ROAD"
 summary: "Real ORNL Automotive Dynamometer CAN intrusion dataset with verified fuzzing, targeted ID, masquerade, and accelerator attacks captured on a dynamometer."
 type: entity
 category: "Datasets"
-url: "https://0xsam.com/road/"
-status: published
-last_checked: 2026-11-17
-created: 2026-10-31
-updated: 2026-11-30
-depth: full
-source_list: awesome-automotive-security
-source_commit: b7b92a7
+url: "https://zenodo.org/records/10462796"
+status: "published"
+last_checked: "2026-11-17"
+created: "2026-10-31"
+updated: "2026-12-22"
+depth: "full"
+source_list: "awesome-automotive-security"
+source_commit: "098e43a"
 list_summary: "Real ORNL Automotive Dynamometer CAN intrusion dataset with verified fuzzing, targeted ID, masquerade, and accelerator attacks captured on a dynamometer."
 related:
   - "can-mirgu"
